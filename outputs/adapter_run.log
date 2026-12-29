@@ -1,0 +1,15 @@
+﻿=== [1] Loading & Adapting QEvasion ===
+QEvasion train_full=3448, train_sub=2940, val=508, test=308
+QEvasion raw->canonical mapping: {'Clear Reply': 'Clear Reply', 'Ambivalent': 'Ambivalent Reply', 'Ambivalent Reply': 'Ambivalent Reply', 'Clear Non-Reply': 'Clear Non-Reply'}
+QEvasion train_full label counts: {'Ambivalent Reply': 2040, 'Clear Reply': 1052, 'Clear Non-Reply': 356}
+QEvasion val label counts: {'Ambivalent Reply': 309, 'Clear Reply': 146, 'Clear Non-Reply': 53}
+QEvasion test label counts: {'Ambivalent Reply': 206, 'Clear Reply': 79, 'Clear Non-Reply': 23}
+Leakage audit: val-train_sub URL overlap=0, official test-train URL overlap=118/308 (38.31%)
+Adapter label guard verified -> [QEvasion] Unregistered raw label value(s) detected: ['UnknownLabel']. Registered keys: ['Ambivalent', 'Ambivalent Reply', 'Clear Non-Reply', 'Clear Reply']
+
+=== [2] Loading & Adapting EZ-STANCE (Subtask A Mixed) ===
+EZ-STANCE train=32635, val=6703, test=7798
+EZ-STANCE train label counts: {'FAVOR': 11217, 'AGAINST': 10741, 'NONE': 10677}
+EZ-STANCE test label counts: {'FAVOR': 2669, 'NONE': 2653, 'AGAINST': 2476}
+EZ-STANCE train-test target overlap=0 (strict zero-shot)
+

@@ -1,0 +1,309 @@
+﻿id,gold,prediction,correct,prob_clear_reply,prob_ambivalent_reply,prob_clear_non_reply,pred_coarse_only,pred_fine_agg,pred_fine_9class,fine_label_maj,coarse_fine_agree,in_train_url
+QEvasion_test_0,Ambivalent Reply,Ambivalent Reply,1,0.032059,0.564196,0.403745,Ambivalent Reply,Ambivalent Reply,Claims ignorance,Dodging,1,0
+QEvasion_test_1,Ambivalent Reply,Ambivalent Reply,1,0.037977,0.880028,0.081995,Ambivalent Reply,Ambivalent Reply,Implicit,General,1,1
+QEvasion_test_2,Ambivalent Reply,Ambivalent Reply,1,0.216289,0.741196,0.042514,Ambivalent Reply,Ambivalent Reply,Dodging,Implicit,1,0
+QEvasion_test_3,Ambivalent Reply,Ambivalent Reply,1,0.247038,0.411414,0.341549,Clear Non-Reply,Ambivalent Reply,Explicit,General,0,0
+QEvasion_test_4,Ambivalent Reply,Ambivalent Reply,1,0.365084,0.531943,0.102973,Ambivalent Reply,Ambivalent Reply,Explicit,Dodging,1,0
+QEvasion_test_5,Ambivalent Reply,Ambivalent Reply,1,0.043519,0.928653,0.027828,Ambivalent Reply,Ambivalent Reply,Deflection,Dodging,1,0
+QEvasion_test_6,Ambivalent Reply,Ambivalent Reply,1,0.009873,0.966055,0.024072,Ambivalent Reply,Ambivalent Reply,Dodging,Dodging,1,0
+QEvasion_test_7,Ambivalent Reply,Ambivalent Reply,1,0.04317,0.915446,0.041384,Ambivalent Reply,Ambivalent Reply,Implicit,Dodging,1,0
+QEvasion_test_8,Ambivalent Reply,Clear Reply,0,0.549178,0.434642,0.016181,Clear Reply,Ambivalent Reply,Explicit,General,0,1
+QEvasion_test_9,Ambivalent Reply,Ambivalent Reply,1,0.026152,0.939836,0.034013,Ambivalent Reply,Ambivalent Reply,Dodging,Implicit,1,0
+QEvasion_test_10,Ambivalent Reply,Ambivalent Reply,1,0.137503,0.831505,0.030992,Ambivalent Reply,Ambivalent Reply,Dodging,Implicit,1,1
+QEvasion_test_11,Clear Reply,Ambivalent Reply,0,0.186379,0.643034,0.170587,Ambivalent Reply,Ambivalent Reply,General,Explicit,1,0
+QEvasion_test_12,Ambivalent Reply,Clear Reply,0,0.720266,0.259696,0.020038,Clear Reply,Clear Reply,Explicit,Dodging,1,0
+QEvasion_test_13,Clear Reply,Ambivalent Reply,0,0.081897,0.855131,0.062972,Ambivalent Reply,Ambivalent Reply,Dodging,Explicit,1,1
+QEvasion_test_14,Ambivalent Reply,Ambivalent Reply,1,0.162818,0.805942,0.03124,Ambivalent Reply,Ambivalent Reply,Implicit,Deflection,1,0
+QEvasion_test_15,Clear Reply,Ambivalent Reply,0,0.434835,0.524608,0.040557,Ambivalent Reply,Ambivalent Reply,Explicit,Explicit,1,0
+QEvasion_test_16,Ambivalent Reply,Clear Non-Reply,0,0.021581,0.067743,0.910676,Clear Non-Reply,Clear Non-Reply,Claims ignorance,Dodging,1,0
+QEvasion_test_17,Ambivalent Reply,Ambivalent Reply,1,0.023495,0.709579,0.266927,Ambivalent Reply,Ambivalent Reply,Dodging,Dodging,1,0
+QEvasion_test_18,Ambivalent Reply,Ambivalent Reply,1,0.095134,0.852012,0.052854,Ambivalent Reply,Ambivalent Reply,Implicit,Dodging,1,0
+QEvasion_test_19,Ambivalent Reply,Ambivalent Reply,1,0.222515,0.756848,0.020637,Ambivalent Reply,Ambivalent Reply,Dodging,Implicit,1,0
+QEvasion_test_20,Ambivalent Reply,Ambivalent Reply,1,0.059413,0.907385,0.033202,Ambivalent Reply,Ambivalent Reply,Implicit,General,1,1
+QEvasion_test_21,Clear Reply,Clear Reply,1,0.93818,0.052326,0.009494,Clear Reply,Clear Reply,Explicit,Explicit,1,1
+QEvasion_test_22,Ambivalent Reply,Ambivalent Reply,1,0.079897,0.90081,0.019293,Ambivalent Reply,Ambivalent Reply,General,Implicit,1,1
+QEvasion_test_23,Ambivalent Reply,Ambivalent Reply,1,0.080098,0.893326,0.026577,Ambivalent Reply,Ambivalent Reply,Implicit,General,1,1
+QEvasion_test_24,Ambivalent Reply,Ambivalent Reply,1,0.052497,0.917842,0.029661,Ambivalent Reply,Ambivalent Reply,Dodging,Implicit,1,0
+QEvasion_test_25,Ambivalent Reply,Ambivalent Reply,1,0.210501,0.748753,0.040746,Ambivalent Reply,Ambivalent Reply,General,Deflection,1,1
+QEvasion_test_26,Ambivalent Reply,Ambivalent Reply,1,0.356161,0.551566,0.092273,Ambivalent Reply,Ambivalent Reply,Explicit,Deflection,1,0
+QEvasion_test_27,Ambivalent Reply,Ambivalent Reply,1,0.025084,0.934843,0.040072,Ambivalent Reply,Ambivalent Reply,Implicit,Dodging,1,1
+QEvasion_test_28,Ambivalent Reply,Ambivalent Reply,1,0.199298,0.758301,0.0424,Ambivalent Reply,Ambivalent Reply,Implicit,Dodging,1,0
+QEvasion_test_29,Clear Non-Reply,Clear Non-Reply,1,0.036684,0.460197,0.503119,Ambivalent Reply,Clear Non-Reply,Declining to answer,Declining to answer,0,0
+QEvasion_test_30,Clear Reply,Ambivalent Reply,0,0.07765,0.890966,0.031385,Ambivalent Reply,Ambivalent Reply,General,Explicit,1,1
+QEvasion_test_31,Ambivalent Reply,Clear Reply,0,0.672023,0.311047,0.01693,Clear Reply,Clear Reply,Explicit,General,1,0
+QEvasion_test_32,Clear Non-Reply,Ambivalent Reply,0,0.091463,0.884435,0.024102,Ambivalent Reply,Ambivalent Reply,Dodging,Declining to answer,1,1
+QEvasion_test_33,Ambivalent Reply,Clear Non-Reply,0,0.04261,0.33224,0.625149,Clear Non-Reply,Clear Non-Reply,Claims ignorance,General,1,1
+QEvasion_test_34,Ambivalent Reply,Ambivalent Reply,1,0.12564,0.849976,0.024384,Ambivalent Reply,Ambivalent Reply,Implicit,Implicit,1,1
+QEvasion_test_35,Ambivalent Reply,Ambivalent Reply,1,0.08437,0.8969,0.01873,Ambivalent Reply,Ambivalent Reply,Deflection,Dodging,1,0
+QEvasion_test_36,Clear Reply,Ambivalent Reply,0,0.009689,0.856495,0.133816,Ambivalent Reply,Ambivalent Reply,Dodging,Explicit,1,0
+QEvasion_test_37,Ambivalent Reply,Ambivalent Reply,1,0.245626,0.680616,0.073758,Ambivalent Reply,Ambivalent Reply,Implicit,Implicit,1,0
+QEvasion_test_38,Ambivalent Reply,Clear Reply,0,0.614704,0.364785,0.020511,Clear Reply,Clear Reply,Explicit,General,1,0
+QEvasion_test_39,Ambivalent Reply,Ambivalent Reply,1,0.079273,0.860913,0.059815,Ambivalent Reply,Ambivalent Reply,General,Partial/half-answer,1,1
+QEvasion_test_40,Ambivalent Reply,Ambivalent Reply,1,0.130398,0.641451,0.228151,Ambivalent Reply,Ambivalent Reply,Implicit,Implicit,1,1
+QEvasion_test_41,Ambivalent Reply,Ambivalent Reply,1,0.042981,0.918066,0.038952,Ambivalent Reply,Ambivalent Reply,Dodging,Implicit,1,1
+QEvasion_test_42,Ambivalent Reply,Ambivalent Reply,1,0.038959,0.941776,0.019264,Ambivalent Reply,Ambivalent Reply,Implicit,Dodging,1,0
+QEvasion_test_43,Ambivalent Reply,Ambivalent Reply,1,0.032241,0.891149,0.07661,Ambivalent Reply,Ambivalent Reply,Implicit,Dodging,1,1
+QEvasion_test_44,Ambivalent Reply,Ambivalent Reply,1,0.056518,0.919967,0.023515,Ambivalent Reply,Ambivalent Reply,General,Implicit,1,1
+QEvasion_test_45,Ambivalent Reply,Ambivalent Reply,1,0.080848,0.880467,0.038684,Ambivalent Reply,Ambivalent Reply,General,Implicit,1,1
+QEvasion_test_46,Clear Reply,Clear Reply,1,0.680464,0.304645,0.014891,Clear Reply,Clear Reply,Explicit,Explicit,1,1
+QEvasion_test_47,Ambivalent Reply,Ambivalent Reply,1,0.206717,0.76332,0.029963,Ambivalent Reply,Ambivalent Reply,General,Explicit,1,0
+QEvasion_test_48,Ambivalent Reply,Ambivalent Reply,1,0.230564,0.702682,0.066754,Ambivalent Reply,Ambivalent Reply,Implicit,General,1,0
+QEvasion_test_49,Clear Non-Reply,Clear Non-Reply,1,0.015392,0.338552,0.646056,Clear Non-Reply,Clear Non-Reply,Declining to answer,Claims ignorance,1,0
+QEvasion_test_50,Ambivalent Reply,Ambivalent Reply,1,0.114856,0.845654,0.03949,Ambivalent Reply,Ambivalent Reply,Dodging,Deflection,1,0
+QEvasion_test_51,Clear Reply,Ambivalent Reply,0,0.327688,0.647538,0.024774,Ambivalent Reply,Ambivalent Reply,Explicit,Explicit,1,0
+QEvasion_test_52,Ambivalent Reply,Clear Reply,0,0.718058,0.266789,0.015152,Clear Reply,Clear Reply,Explicit,General,1,1
+QEvasion_test_53,Ambivalent Reply,Ambivalent Reply,1,0.022376,0.955224,0.0224,Ambivalent Reply,Ambivalent Reply,Dodging,Implicit,1,0
+QEvasion_test_54,Clear Reply,Clear Non-Reply,0,0.053264,0.211106,0.73563,Clear Non-Reply,Clear Non-Reply,Claims ignorance,Explicit,1,0
+QEvasion_test_55,Ambivalent Reply,Ambivalent Reply,1,0.137864,0.836065,0.026071,Ambivalent Reply,Ambivalent Reply,Implicit,General,1,0
+QEvasion_test_56,Clear Non-Reply,Ambivalent Reply,0,0.02294,0.794097,0.182964,Ambivalent Reply,Ambivalent Reply,Dodging,Claims ignorance,1,0
+QEvasion_test_57,Ambivalent Reply,Clear Non-Reply,0,0.027833,0.188669,0.783498,Clear Non-Reply,Clear Non-Reply,Claims ignorance,Dodging,1,0
+QEvasion_test_58,Clear Reply,Ambivalent Reply,0,0.15282,0.575283,0.271897,Ambivalent Reply,Ambivalent Reply,Declining to answer,Explicit,1,1
+QEvasion_test_59,Ambivalent Reply,Ambivalent Reply,1,0.141178,0.835403,0.023419,Ambivalent Reply,Ambivalent Reply,Implicit,Explicit,1,0
+QEvasion_test_60,Clear Reply,Ambivalent Reply,0,0.124128,0.560333,0.315539,Ambivalent Reply,Ambivalent Reply,Dodging,Explicit,1,1
+QEvasion_test_61,Clear Reply,Clear Reply,1,0.965654,0.02667,0.007677,Clear Reply,Clear Reply,Explicit,Explicit,1,1
+QEvasion_test_62,Ambivalent Reply,Ambivalent Reply,1,0.029921,0.932267,0.037812,Ambivalent Reply,Ambivalent Reply,Dodging,Dodging,1,0
+QEvasion_test_63,Clear Reply,Clear Reply,1,0.635101,0.340657,0.024242,Clear Reply,Clear Reply,Explicit,Explicit,1,0
+QEvasion_test_64,Ambivalent Reply,Ambivalent Reply,1,0.04202,0.694502,0.263478,Ambivalent Reply,Ambivalent Reply,Claims ignorance,Explicit,1,1
+QEvasion_test_65,Ambivalent Reply,Ambivalent Reply,1,0.257698,0.649786,0.092515,Ambivalent Reply,Ambivalent Reply,Explicit,Partial/half-answer,1,0
+QEvasion_test_66,Clear Reply,Clear Reply,1,0.697411,0.285419,0.01717,Clear Reply,Clear Reply,Explicit,Explicit,1,0
+QEvasion_test_67,Clear Reply,Clear Reply,1,0.528724,0.453209,0.018067,Clear Reply,Clear Reply,Explicit,Explicit,1,0
+QEvasion_test_68,Ambivalent Reply,Ambivalent Reply,1,0.136951,0.838748,0.024301,Ambivalent Reply,Ambivalent Reply,General,Dodging,1,0
+QEvasion_test_69,Clear Reply,Ambivalent Reply,0,0.429188,0.533793,0.037018,Ambivalent Reply,Ambivalent Reply,Explicit,Explicit,1,0
+QEvasion_test_70,Clear Reply,Ambivalent Reply,0,0.161677,0.802385,0.035938,Ambivalent Reply,Ambivalent Reply,Dodging,Explicit,1,1
+QEvasion_test_71,Clear Non-Reply,Clear Non-Reply,1,0.037771,0.153072,0.809157,Clear Non-Reply,Clear Non-Reply,Claims ignorance,Claims ignorance,1,0
+QEvasion_test_72,Clear Non-Reply,Clear Non-Reply,1,0.055685,0.25206,0.692256,Clear Non-Reply,Clear Non-Reply,Claims ignorance,Clarification,1,0
+QEvasion_test_73,Clear Reply,Ambivalent Reply,0,0.172544,0.799674,0.027781,Ambivalent Reply,Ambivalent Reply,Dodging,Explicit,1,0
+QEvasion_test_74,Ambivalent Reply,Ambivalent Reply,1,0.16133,0.793796,0.044875,Ambivalent Reply,Ambivalent Reply,Implicit,Implicit,1,1
+QEvasion_test_75,Ambivalent Reply,Ambivalent Reply,1,0.078357,0.863876,0.057767,Ambivalent Reply,Ambivalent Reply,Deflection,Dodging,1,0
+QEvasion_test_76,Clear Reply,Ambivalent Reply,0,0.479719,0.497386,0.022895,Clear Reply,Ambivalent Reply,Explicit,Explicit,0,0
+QEvasion_test_77,Ambivalent Reply,Ambivalent Reply,1,0.058788,0.681646,0.259566,Ambivalent Reply,Ambivalent Reply,General,Dodging,1,0
+QEvasion_test_78,Ambivalent Reply,Ambivalent Reply,1,0.036636,0.9368,0.026564,Ambivalent Reply,Ambivalent Reply,Implicit,General,1,1
+QEvasion_test_79,Ambivalent Reply,Clear Reply,0,0.728771,0.247013,0.024217,Clear Reply,Clear Reply,Explicit,Explicit,1,0
+QEvasion_test_80,Clear Reply,Clear Reply,1,0.543883,0.431751,0.024366,Clear Reply,Clear Reply,Explicit,Explicit,1,0
+QEvasion_test_81,Ambivalent Reply,Ambivalent Reply,1,0.050686,0.713184,0.236131,Ambivalent Reply,Ambivalent Reply,Dodging,General,1,1
+QEvasion_test_82,Ambivalent Reply,Ambivalent Reply,1,0.038508,0.937537,0.023955,Ambivalent Reply,Ambivalent Reply,Deflection,Implicit,1,0
+QEvasion_test_83,Ambivalent Reply,Clear Non-Reply,0,0.04126,0.116672,0.842067,Clear Non-Reply,Clear Non-Reply,Claims ignorance,Dodging,1,1
+QEvasion_test_84,Clear Non-Reply,Clear Non-Reply,1,0.062989,0.137405,0.799605,Clear Non-Reply,Clear Non-Reply,Claims ignorance,Claims ignorance,1,0
+QEvasion_test_85,Ambivalent Reply,Ambivalent Reply,1,0.170206,0.801488,0.028307,Ambivalent Reply,Ambivalent Reply,Implicit,General,1,1
+QEvasion_test_86,Ambivalent Reply,Ambivalent Reply,1,0.201065,0.762547,0.036388,Ambivalent Reply,Ambivalent Reply,Implicit,Deflection,1,0
+QEvasion_test_87,Clear Reply,Clear Reply,1,0.575578,0.407618,0.016803,Clear Reply,Clear Reply,Explicit,Explicit,1,0
+QEvasion_test_88,Clear Non-Reply,Ambivalent Reply,0,0.031453,0.820301,0.148246,Ambivalent Reply,Ambivalent Reply,Dodging,Claims ignorance,1,0
+QEvasion_test_89,Clear Reply,Ambivalent Reply,0,0.077491,0.901053,0.021457,Ambivalent Reply,Ambivalent Reply,Implicit,Explicit,1,1
+QEvasion_test_90,Clear Reply,Ambivalent Reply,0,0.122965,0.680846,0.196189,Ambivalent Reply,Ambivalent Reply,Deflection,Explicit,1,0
+QEvasion_test_91,Ambivalent Reply,Ambivalent Reply,1,0.074351,0.899613,0.026036,Ambivalent Reply,Ambivalent Reply,Dodging,Deflection,1,1
+QEvasion_test_92,Ambivalent Reply,Ambivalent Reply,1,0.406024,0.546694,0.047282,Ambivalent Reply,Ambivalent Reply,Explicit,Dodging,1,1
+QEvasion_test_93,Clear Reply,Ambivalent Reply,0,0.065192,0.910333,0.024475,Ambivalent Reply,Ambivalent Reply,General,Explicit,1,1
+QEvasion_test_94,Clear Non-Reply,Clear Non-Reply,1,0.129228,0.068045,0.802727,Clear Non-Reply,Clear Non-Reply,Declining to answer,Declining to answer,1,1
+QEvasion_test_95,Ambivalent Reply,Ambivalent Reply,1,0.021929,0.56544,0.412631,Ambivalent Reply,Clear Non-Reply,Declining to answer,General,0,0
+QEvasion_test_96,Ambivalent Reply,Ambivalent Reply,1,0.091874,0.824941,0.083185,Ambivalent Reply,Ambivalent Reply,General,Implicit,1,0
+QEvasion_test_97,Clear Reply,Ambivalent Reply,0,0.051242,0.928352,0.020407,Ambivalent Reply,Ambivalent Reply,Implicit,Explicit,1,1
+QEvasion_test_98,Ambivalent Reply,Ambivalent Reply,1,0.090394,0.878738,0.030869,Ambivalent Reply,Ambivalent Reply,Implicit,Implicit,1,0
+QEvasion_test_99,Ambivalent Reply,Ambivalent Reply,1,0.012147,0.92214,0.065712,Ambivalent Reply,Ambivalent Reply,Dodging,Dodging,1,1
+QEvasion_test_100,Ambivalent Reply,Ambivalent Reply,1,0.337412,0.565103,0.097485,Ambivalent Reply,Ambivalent Reply,Explicit,General,1,0
+QEvasion_test_101,Clear Reply,Clear Reply,1,0.505334,0.476304,0.018362,Clear Reply,Ambivalent Reply,Explicit,Explicit,0,0
+QEvasion_test_102,Clear Reply,Ambivalent Reply,0,0.134252,0.832897,0.032852,Ambivalent Reply,Ambivalent Reply,Implicit,Explicit,1,1
+QEvasion_test_103,Ambivalent Reply,Clear Reply,0,0.714269,0.262548,0.023182,Clear Reply,Clear Reply,Explicit,General,1,1
+QEvasion_test_104,Ambivalent Reply,Ambivalent Reply,1,0.055146,0.905422,0.039432,Ambivalent Reply,Ambivalent Reply,Implicit,Dodging,1,0
+QEvasion_test_105,Ambivalent Reply,Ambivalent Reply,1,0.096956,0.830654,0.07239,Ambivalent Reply,Ambivalent Reply,General,General,1,1
+QEvasion_test_106,Ambivalent Reply,Ambivalent Reply,1,0.348752,0.603833,0.047416,Ambivalent Reply,Ambivalent Reply,Explicit,Dodging,1,0
+QEvasion_test_107,Ambivalent Reply,Ambivalent Reply,1,0.066191,0.901172,0.032637,Ambivalent Reply,Ambivalent Reply,Implicit,Dodging,1,1
+QEvasion_test_108,Clear Non-Reply,Clear Non-Reply,1,0.029321,0.071389,0.899289,Clear Non-Reply,Clear Non-Reply,Claims ignorance,Claims ignorance,1,0
+QEvasion_test_109,Ambivalent Reply,Ambivalent Reply,1,0.134844,0.836882,0.028274,Ambivalent Reply,Ambivalent Reply,Implicit,Explicit,1,0
+QEvasion_test_110,Ambivalent Reply,Ambivalent Reply,1,0.277396,0.63587,0.086734,Ambivalent Reply,Ambivalent Reply,Explicit,General,1,1
+QEvasion_test_111,Ambivalent Reply,Ambivalent Reply,1,0.054421,0.920272,0.025307,Ambivalent Reply,Ambivalent Reply,Implicit,Implicit,1,0
+QEvasion_test_112,Ambivalent Reply,Ambivalent Reply,1,0.029095,0.741402,0.229503,Ambivalent Reply,Ambivalent Reply,Dodging,Dodging,1,0
+QEvasion_test_113,Clear Reply,Ambivalent Reply,0,0.134778,0.833773,0.031449,Ambivalent Reply,Ambivalent Reply,Implicit,Explicit,1,0
+QEvasion_test_114,Ambivalent Reply,Ambivalent Reply,1,0.278096,0.705727,0.016177,Ambivalent Reply,Ambivalent Reply,Explicit,Implicit,1,0
+QEvasion_test_115,Ambivalent Reply,Ambivalent Reply,1,0.061675,0.903554,0.03477,Ambivalent Reply,Ambivalent Reply,Implicit,General,1,0
+QEvasion_test_116,Ambivalent Reply,Ambivalent Reply,1,0.049281,0.9281,0.022619,Ambivalent Reply,Ambivalent Reply,General,General,1,1
+QEvasion_test_117,Clear Reply,Ambivalent Reply,0,0.185827,0.775971,0.038202,Ambivalent Reply,Ambivalent Reply,Dodging,Explicit,1,0
+QEvasion_test_118,Ambivalent Reply,Ambivalent Reply,1,0.037519,0.940426,0.022054,Ambivalent Reply,Ambivalent Reply,Deflection,Implicit,1,0
+QEvasion_test_119,Ambivalent Reply,Clear Reply,0,0.916911,0.074632,0.008457,Clear Reply,Clear Reply,Explicit,Implicit,1,0
+QEvasion_test_120,Ambivalent Reply,Ambivalent Reply,1,0.023324,0.951297,0.025378,Ambivalent Reply,Ambivalent Reply,Implicit,Dodging,1,0
+QEvasion_test_121,Clear Reply,Clear Reply,1,0.951398,0.039507,0.009095,Clear Reply,Clear Reply,Explicit,Explicit,1,0
+QEvasion_test_122,Clear Reply,Clear Reply,1,0.746475,0.23632,0.017205,Clear Reply,Clear Reply,Explicit,Explicit,1,0
+QEvasion_test_123,Ambivalent Reply,Ambivalent Reply,1,0.249071,0.684459,0.06647,Ambivalent Reply,Ambivalent Reply,General,General,1,0
+QEvasion_test_124,Clear Reply,Ambivalent Reply,0,0.36428,0.612217,0.023504,Ambivalent Reply,Ambivalent Reply,Explicit,Explicit,1,0
+QEvasion_test_125,Clear Reply,Clear Reply,1,0.632365,0.347772,0.019862,Clear Reply,Clear Reply,Explicit,Explicit,1,0
+QEvasion_test_126,Ambivalent Reply,Ambivalent Reply,1,0.015391,0.965068,0.019541,Ambivalent Reply,Ambivalent Reply,Dodging,Implicit,1,0
+QEvasion_test_127,Ambivalent Reply,Ambivalent Reply,1,0.092402,0.885811,0.021787,Ambivalent Reply,Ambivalent Reply,Implicit,Implicit,1,1
+QEvasion_test_128,Ambivalent Reply,Ambivalent Reply,1,0.006153,0.946265,0.047582,Ambivalent Reply,Ambivalent Reply,Dodging,Dodging,1,0
+QEvasion_test_129,Ambivalent Reply,Ambivalent Reply,1,0.168646,0.779379,0.051974,Ambivalent Reply,Ambivalent Reply,General,Partial/half-answer,1,1
+QEvasion_test_130,Ambivalent Reply,Ambivalent Reply,1,0.021676,0.966249,0.012075,Ambivalent Reply,Ambivalent Reply,Dodging,Dodging,1,1
+QEvasion_test_131,Ambivalent Reply,Ambivalent Reply,1,0.039455,0.885837,0.074708,Ambivalent Reply,Ambivalent Reply,Dodging,Dodging,1,0
+QEvasion_test_132,Ambivalent Reply,Ambivalent Reply,1,0.018303,0.90591,0.075786,Ambivalent Reply,Ambivalent Reply,General,Deflection,1,0
+QEvasion_test_133,Clear Reply,Ambivalent Reply,0,0.135417,0.817979,0.046604,Ambivalent Reply,Ambivalent Reply,Implicit,Explicit,1,0
+QEvasion_test_134,Ambivalent Reply,Ambivalent Reply,1,0.071556,0.878352,0.050093,Ambivalent Reply,Ambivalent Reply,General,Implicit,1,0
+QEvasion_test_135,Ambivalent Reply,Clear Reply,0,0.448572,0.402032,0.149396,Clear Reply,Ambivalent Reply,Explicit,Explicit,0,1
+QEvasion_test_136,Ambivalent Reply,Ambivalent Reply,1,0.334705,0.646773,0.018522,Ambivalent Reply,Ambivalent Reply,Explicit,Implicit,1,0
+QEvasion_test_137,Ambivalent Reply,Ambivalent Reply,1,0.077344,0.901987,0.020668,Ambivalent Reply,Ambivalent Reply,Implicit,Deflection,1,1
+QEvasion_test_138,Ambivalent Reply,Ambivalent Reply,1,0.383206,0.580198,0.036597,Ambivalent Reply,Ambivalent Reply,Explicit,Explicit,1,0
+QEvasion_test_139,Clear Reply,Clear Non-Reply,0,0.100284,0.270889,0.628827,Clear Non-Reply,Clear Non-Reply,Declining to answer,Explicit,1,1
+QEvasion_test_140,Ambivalent Reply,Clear Reply,0,0.905455,0.082853,0.011693,Clear Reply,Clear Reply,Explicit,Implicit,1,1
+QEvasion_test_141,Clear Reply,Clear Reply,1,0.75422,0.229318,0.016462,Clear Reply,Clear Reply,Explicit,Explicit,1,0
+QEvasion_test_142,Ambivalent Reply,Ambivalent Reply,1,0.037281,0.936801,0.025918,Ambivalent Reply,Ambivalent Reply,Dodging,Deflection,1,0
+QEvasion_test_143,Ambivalent Reply,Ambivalent Reply,1,0.04063,0.934026,0.025344,Ambivalent Reply,Ambivalent Reply,Deflection,Implicit,1,1
+QEvasion_test_144,Clear Reply,Ambivalent Reply,0,0.09207,0.474411,0.433519,Ambivalent Reply,Ambivalent Reply,Clarification,Explicit,1,1
+QEvasion_test_145,Clear Reply,Clear Non-Reply,0,0.094832,0.092761,0.812407,Clear Non-Reply,Clear Non-Reply,Claims ignorance,Explicit,1,0
+QEvasion_test_146,Clear Reply,Ambivalent Reply,0,0.160287,0.809454,0.030259,Ambivalent Reply,Ambivalent Reply,Implicit,Explicit,1,0
+QEvasion_test_147,Clear Reply,Clear Reply,1,0.929068,0.05157,0.019362,Clear Reply,Clear Reply,Explicit,Explicit,1,0
+QEvasion_test_148,Ambivalent Reply,Ambivalent Reply,1,0.042461,0.932636,0.024903,Ambivalent Reply,Ambivalent Reply,Implicit,Implicit,1,1
+QEvasion_test_149,Ambivalent Reply,Ambivalent Reply,1,0.10221,0.77872,0.119071,Ambivalent Reply,Ambivalent Reply,Dodging,Implicit,1,0
+QEvasion_test_150,Clear Reply,Ambivalent Reply,0,0.161353,0.644087,0.19456,Ambivalent Reply,Ambivalent Reply,Dodging,Explicit,1,1
+QEvasion_test_151,Ambivalent Reply,Ambivalent Reply,1,0.024898,0.934256,0.040846,Ambivalent Reply,Ambivalent Reply,Dodging,Implicit,1,0
+QEvasion_test_152,Ambivalent Reply,Ambivalent Reply,1,0.030591,0.947651,0.021759,Ambivalent Reply,Ambivalent Reply,Dodging,General,1,0
+QEvasion_test_153,Ambivalent Reply,Ambivalent Reply,1,0.040708,0.923521,0.035771,Ambivalent Reply,Ambivalent Reply,Dodging,Dodging,1,0
+QEvasion_test_154,Clear Reply,Clear Reply,1,0.828618,0.15911,0.012272,Clear Reply,Clear Reply,Explicit,Explicit,1,0
+QEvasion_test_155,Ambivalent Reply,Ambivalent Reply,1,0.452586,0.531698,0.015716,Clear Reply,Ambivalent Reply,Explicit,Dodging,0,1
+QEvasion_test_156,Ambivalent Reply,Ambivalent Reply,1,0.01216,0.946878,0.040962,Ambivalent Reply,Ambivalent Reply,Dodging,Deflection,1,1
+QEvasion_test_157,Ambivalent Reply,Ambivalent Reply,1,0.02819,0.651315,0.320495,Ambivalent Reply,Ambivalent Reply,Dodging,General,1,0
+QEvasion_test_158,Clear Reply,Clear Reply,1,0.580108,0.402364,0.017529,Clear Reply,Clear Reply,Explicit,Explicit,1,0
+QEvasion_test_159,Ambivalent Reply,Ambivalent Reply,1,0.132251,0.706616,0.161133,Ambivalent Reply,Ambivalent Reply,Implicit,Explicit,1,0
+QEvasion_test_160,Ambivalent Reply,Ambivalent Reply,1,0.143614,0.797064,0.059322,Ambivalent Reply,Ambivalent Reply,Deflection,Implicit,1,0
+QEvasion_test_161,Ambivalent Reply,Ambivalent Reply,1,0.069974,0.912211,0.017815,Ambivalent Reply,Ambivalent Reply,Dodging,General,1,0
+QEvasion_test_162,Ambivalent Reply,Ambivalent Reply,1,0.032532,0.880057,0.087412,Ambivalent Reply,Ambivalent Reply,Dodging,Dodging,1,1
+QEvasion_test_163,Clear Reply,Ambivalent Reply,0,0.075548,0.897184,0.027268,Ambivalent Reply,Ambivalent Reply,Implicit,Explicit,1,1
+QEvasion_test_164,Clear Reply,Clear Reply,1,0.941324,0.049102,0.009574,Clear Reply,Clear Reply,Explicit,Explicit,1,0
+QEvasion_test_165,Clear Reply,Ambivalent Reply,0,0.085897,0.818306,0.095797,Ambivalent Reply,Ambivalent Reply,Implicit,Explicit,1,0
+QEvasion_test_166,Ambivalent Reply,Ambivalent Reply,1,0.127605,0.850315,0.022081,Ambivalent Reply,Ambivalent Reply,Dodging,General,1,0
+QEvasion_test_167,Ambivalent Reply,Clear Non-Reply,0,0.004088,0.090246,0.905666,Clear Non-Reply,Clear Non-Reply,Declining to answer,Dodging,1,0
+QEvasion_test_168,Ambivalent Reply,Ambivalent Reply,1,0.068646,0.85758,0.073774,Ambivalent Reply,Ambivalent Reply,Dodging,Dodging,1,0
+QEvasion_test_169,Ambivalent Reply,Ambivalent Reply,1,0.190782,0.549464,0.259754,Ambivalent Reply,Ambivalent Reply,Explicit,Implicit,1,1
+QEvasion_test_170,Ambivalent Reply,Ambivalent Reply,1,0.117666,0.854053,0.028281,Ambivalent Reply,Ambivalent Reply,Dodging,Dodging,1,0
+QEvasion_test_171,Clear Reply,Ambivalent Reply,0,0.09305,0.839861,0.067089,Ambivalent Reply,Ambivalent Reply,Implicit,Explicit,1,0
+QEvasion_test_172,Ambivalent Reply,Ambivalent Reply,1,0.207252,0.608019,0.184729,Ambivalent Reply,Ambivalent Reply,General,Dodging,1,0
+QEvasion_test_173,Ambivalent Reply,Ambivalent Reply,1,0.032508,0.94113,0.026363,Ambivalent Reply,Ambivalent Reply,Dodging,General,1,0
+QEvasion_test_174,Clear Reply,Ambivalent Reply,0,0.159024,0.819731,0.021246,Ambivalent Reply,Ambivalent Reply,Implicit,Explicit,1,0
+QEvasion_test_175,Ambivalent Reply,Ambivalent Reply,1,0.25315,0.694347,0.052503,Ambivalent Reply,Ambivalent Reply,Implicit,Implicit,1,0
+QEvasion_test_176,Ambivalent Reply,Ambivalent Reply,1,0.343724,0.505969,0.150306,Clear Reply,Ambivalent Reply,Implicit,Deflection,0,1
+QEvasion_test_177,Ambivalent Reply,Ambivalent Reply,1,0.062648,0.876838,0.060515,Ambivalent Reply,Ambivalent Reply,General,General,1,1
+QEvasion_test_178,Ambivalent Reply,Ambivalent Reply,1,0.056155,0.917561,0.026284,Ambivalent Reply,Ambivalent Reply,Dodging,Implicit,1,1
+QEvasion_test_179,Ambivalent Reply,Ambivalent Reply,1,0.024403,0.903175,0.072422,Ambivalent Reply,Ambivalent Reply,Deflection,General,1,1
+QEvasion_test_180,Ambivalent Reply,Ambivalent Reply,1,0.101438,0.837343,0.06122,Ambivalent Reply,Ambivalent Reply,Deflection,Implicit,1,1
+QEvasion_test_181,Ambivalent Reply,Ambivalent Reply,1,0.156556,0.524761,0.318683,Ambivalent Reply,Ambivalent Reply,General,Dodging,1,0
+QEvasion_test_182,Ambivalent Reply,Ambivalent Reply,1,0.051288,0.870674,0.078037,Ambivalent Reply,Ambivalent Reply,Dodging,Deflection,1,0
+QEvasion_test_183,Clear Non-Reply,Ambivalent Reply,0,0.023882,0.85132,0.124798,Ambivalent Reply,Ambivalent Reply,Dodging,Declining to answer,1,0
+QEvasion_test_184,Clear Reply,Clear Reply,1,0.969295,0.024343,0.006362,Clear Reply,Clear Reply,Explicit,Explicit,1,0
+QEvasion_test_185,Ambivalent Reply,Ambivalent Reply,1,0.054357,0.898597,0.047046,Ambivalent Reply,Ambivalent Reply,Implicit,Deflection,1,0
+QEvasion_test_186,Clear Non-Reply,Clear Non-Reply,1,0.005377,0.015896,0.978727,Clear Non-Reply,Clear Non-Reply,Declining to answer,Declining to answer,1,1
+QEvasion_test_187,Ambivalent Reply,Ambivalent Reply,1,0.053637,0.93087,0.015493,Ambivalent Reply,Ambivalent Reply,Implicit,Implicit,1,1
+QEvasion_test_188,Clear Non-Reply,Ambivalent Reply,0,0.287973,0.680784,0.031243,Ambivalent Reply,Ambivalent Reply,Explicit,Declining to answer,1,1
+QEvasion_test_189,Ambivalent Reply,Ambivalent Reply,1,0.059385,0.908378,0.032237,Ambivalent Reply,Ambivalent Reply,Deflection,Implicit,1,0
+QEvasion_test_190,Ambivalent Reply,Ambivalent Reply,1,0.042584,0.789052,0.168363,Ambivalent Reply,Ambivalent Reply,General,General,1,1
+QEvasion_test_191,Clear Reply,Ambivalent Reply,0,0.189906,0.739347,0.070747,Ambivalent Reply,Ambivalent Reply,Implicit,Explicit,1,1
+QEvasion_test_192,Ambivalent Reply,Ambivalent Reply,1,0.017835,0.963101,0.019064,Ambivalent Reply,Ambivalent Reply,Dodging,Implicit,1,0
+QEvasion_test_193,Clear Reply,Ambivalent Reply,0,0.101269,0.862032,0.036699,Ambivalent Reply,Ambivalent Reply,General,Explicit,1,1
+QEvasion_test_194,Ambivalent Reply,Ambivalent Reply,1,0.045511,0.925644,0.028845,Ambivalent Reply,Ambivalent Reply,General,Dodging,1,1
+QEvasion_test_195,Ambivalent Reply,Ambivalent Reply,1,0.344554,0.641153,0.014293,Ambivalent Reply,Ambivalent Reply,Explicit,General,1,1
+QEvasion_test_196,Ambivalent Reply,Clear Reply,0,0.736095,0.229554,0.034351,Clear Reply,Clear Reply,Explicit,General,1,0
+QEvasion_test_197,Ambivalent Reply,Ambivalent Reply,1,0.095215,0.884652,0.020132,Ambivalent Reply,Ambivalent Reply,Implicit,General,1,0
+QEvasion_test_198,Clear Reply,Ambivalent Reply,0,0.15677,0.821155,0.022075,Ambivalent Reply,Ambivalent Reply,General,Explicit,1,0
+QEvasion_test_199,Ambivalent Reply,Ambivalent Reply,1,0.047293,0.925819,0.026888,Ambivalent Reply,Ambivalent Reply,Implicit,General,1,0
+QEvasion_test_200,Ambivalent Reply,Ambivalent Reply,1,0.164543,0.563722,0.271735,Ambivalent Reply,Ambivalent Reply,Dodging,Implicit,1,1
+QEvasion_test_201,Ambivalent Reply,Clear Reply,0,0.906619,0.085421,0.007959,Clear Reply,Clear Reply,Explicit,Implicit,1,0
+QEvasion_test_202,Ambivalent Reply,Ambivalent Reply,1,0.146119,0.789294,0.064587,Ambivalent Reply,Ambivalent Reply,Implicit,General,1,1
+QEvasion_test_203,Ambivalent Reply,Ambivalent Reply,1,0.028401,0.939058,0.032541,Ambivalent Reply,Ambivalent Reply,Implicit,Dodging,1,0
+QEvasion_test_204,Ambivalent Reply,Ambivalent Reply,1,0.06642,0.911645,0.021934,Ambivalent Reply,Ambivalent Reply,Dodging,Implicit,1,0
+QEvasion_test_205,Ambivalent Reply,Ambivalent Reply,1,0.184057,0.777542,0.038401,Ambivalent Reply,Ambivalent Reply,Implicit,Implicit,1,1
+QEvasion_test_206,Ambivalent Reply,Clear Reply,0,0.790693,0.187541,0.021767,Clear Reply,Clear Reply,Explicit,Dodging,1,0
+QEvasion_test_207,Ambivalent Reply,Ambivalent Reply,1,0.129291,0.809687,0.061022,Ambivalent Reply,Ambivalent Reply,Implicit,Implicit,1,1
+QEvasion_test_208,Ambivalent Reply,Ambivalent Reply,1,0.129837,0.780411,0.089751,Ambivalent Reply,Ambivalent Reply,Implicit,General,1,0
+QEvasion_test_209,Ambivalent Reply,Ambivalent Reply,1,0.310289,0.659984,0.029727,Ambivalent Reply,Ambivalent Reply,Explicit,Explicit,1,0
+QEvasion_test_210,Ambivalent Reply,Ambivalent Reply,1,0.389156,0.57057,0.040273,Ambivalent Reply,Ambivalent Reply,Explicit,General,1,0
+QEvasion_test_211,Ambivalent Reply,Ambivalent Reply,1,0.018062,0.942358,0.039579,Ambivalent Reply,Ambivalent Reply,Implicit,Dodging,1,0
+QEvasion_test_212,Ambivalent Reply,Ambivalent Reply,1,0.362014,0.512957,0.125029,Ambivalent Reply,Ambivalent Reply,Explicit,Implicit,1,1
+QEvasion_test_213,Ambivalent Reply,Ambivalent Reply,1,0.269423,0.689423,0.041154,Ambivalent Reply,Ambivalent Reply,Implicit,Explicit,1,1
+QEvasion_test_214,Ambivalent Reply,Ambivalent Reply,1,0.330501,0.541441,0.128058,Ambivalent Reply,Ambivalent Reply,Explicit,Deflection,1,0
+QEvasion_test_215,Ambivalent Reply,Ambivalent Reply,1,0.046209,0.929931,0.02386,Ambivalent Reply,Ambivalent Reply,Dodging,Implicit,1,1
+QEvasion_test_216,Ambivalent Reply,Ambivalent Reply,1,0.324277,0.642247,0.033476,Ambivalent Reply,Ambivalent Reply,Explicit,Deflection,1,0
+QEvasion_test_217,Ambivalent Reply,Ambivalent Reply,1,0.022498,0.951524,0.025978,Ambivalent Reply,Ambivalent Reply,Deflection,General,1,1
+QEvasion_test_218,Ambivalent Reply,Ambivalent Reply,1,0.107364,0.870649,0.021988,Ambivalent Reply,Ambivalent Reply,Implicit,General,1,0
+QEvasion_test_219,Clear Reply,Ambivalent Reply,0,0.34334,0.622616,0.034044,Ambivalent Reply,Ambivalent Reply,Explicit,Explicit,1,1
+QEvasion_test_220,Ambivalent Reply,Ambivalent Reply,1,0.085762,0.887764,0.026474,Ambivalent Reply,Ambivalent Reply,Dodging,Dodging,1,0
+QEvasion_test_221,Clear Reply,Ambivalent Reply,0,0.06462,0.904326,0.031054,Ambivalent Reply,Ambivalent Reply,Implicit,Explicit,1,1
+QEvasion_test_222,Ambivalent Reply,Ambivalent Reply,1,0.08294,0.872788,0.044272,Ambivalent Reply,Ambivalent Reply,Implicit,General,1,1
+QEvasion_test_223,Clear Reply,Ambivalent Reply,0,0.056023,0.867816,0.076161,Ambivalent Reply,Ambivalent Reply,Dodging,Explicit,1,1
+QEvasion_test_224,Clear Reply,Clear Reply,1,0.644921,0.328192,0.026887,Clear Reply,Clear Reply,Explicit,Explicit,1,1
+QEvasion_test_225,Ambivalent Reply,Ambivalent Reply,1,0.175766,0.758903,0.065331,Ambivalent Reply,Ambivalent Reply,Implicit,Dodging,1,0
+QEvasion_test_226,Ambivalent Reply,Ambivalent Reply,1,0.08532,0.802846,0.111834,Ambivalent Reply,Ambivalent Reply,Implicit,Dodging,1,0
+QEvasion_test_227,Ambivalent Reply,Ambivalent Reply,1,0.034576,0.931132,0.034292,Ambivalent Reply,Ambivalent Reply,Implicit,General,1,1
+QEvasion_test_228,Ambivalent Reply,Ambivalent Reply,1,0.222369,0.57458,0.203052,Ambivalent Reply,Ambivalent Reply,Implicit,Implicit,1,1
+QEvasion_test_229,Clear Reply,Ambivalent Reply,0,0.137392,0.691098,0.17151,Ambivalent Reply,Ambivalent Reply,Implicit,Explicit,1,0
+QEvasion_test_230,Ambivalent Reply,Ambivalent Reply,1,0.435861,0.534303,0.029836,Ambivalent Reply,Ambivalent Reply,Explicit,Deflection,1,1
+QEvasion_test_231,Ambivalent Reply,Ambivalent Reply,1,0.035241,0.940556,0.024203,Ambivalent Reply,Ambivalent Reply,Dodging,General,1,1
+QEvasion_test_232,Ambivalent Reply,Ambivalent Reply,1,0.163619,0.812777,0.023604,Ambivalent Reply,Ambivalent Reply,Implicit,General,1,0
+QEvasion_test_233,Ambivalent Reply,Ambivalent Reply,1,0.231022,0.743168,0.02581,Ambivalent Reply,Ambivalent Reply,General,General,1,0
+QEvasion_test_234,Ambivalent Reply,Ambivalent Reply,1,0.036141,0.901693,0.062165,Ambivalent Reply,Ambivalent Reply,Implicit,Partial/half-answer,1,0
+QEvasion_test_235,Ambivalent Reply,Ambivalent Reply,1,0.139541,0.827045,0.033414,Ambivalent Reply,Ambivalent Reply,General,General,1,0
+QEvasion_test_236,Clear Reply,Clear Reply,1,0.544743,0.353905,0.101351,Clear Reply,Clear Reply,Explicit,Explicit,1,1
+QEvasion_test_237,Clear Non-Reply,Clear Non-Reply,1,0.009498,0.436753,0.55375,Clear Non-Reply,Clear Non-Reply,Clarification,Clarification,1,0
+QEvasion_test_238,Ambivalent Reply,Ambivalent Reply,1,0.037412,0.88315,0.079438,Ambivalent Reply,Ambivalent Reply,Dodging,Dodging,1,0
+QEvasion_test_239,Clear Reply,Ambivalent Reply,0,0.306421,0.671486,0.022093,Ambivalent Reply,Ambivalent Reply,General,Explicit,1,0
+QEvasion_test_240,Clear Non-Reply,Ambivalent Reply,0,0.049658,0.699446,0.250895,Ambivalent Reply,Ambivalent Reply,Dodging,Declining to answer,1,1
+QEvasion_test_241,Ambivalent Reply,Ambivalent Reply,1,0.08021,0.879374,0.040416,Ambivalent Reply,Ambivalent Reply,Implicit,Implicit,1,0
+QEvasion_test_242,Clear Reply,Clear Reply,1,0.876673,0.108428,0.0149,Clear Reply,Clear Reply,Explicit,Explicit,1,0
+QEvasion_test_243,Ambivalent Reply,Ambivalent Reply,1,0.099951,0.83245,0.067599,Ambivalent Reply,Ambivalent Reply,Implicit,General,1,0
+QEvasion_test_244,Ambivalent Reply,Ambivalent Reply,1,0.137714,0.754134,0.108152,Ambivalent Reply,Ambivalent Reply,Implicit,General,1,0
+QEvasion_test_245,Ambivalent Reply,Ambivalent Reply,1,0.349803,0.627618,0.022579,Ambivalent Reply,Ambivalent Reply,Explicit,Implicit,1,0
+QEvasion_test_246,Ambivalent Reply,Ambivalent Reply,1,0.008531,0.938034,0.053435,Ambivalent Reply,Ambivalent Reply,Dodging,Dodging,1,0
+QEvasion_test_247,Clear Reply,Clear Reply,1,0.912325,0.077872,0.009803,Clear Reply,Clear Reply,Explicit,Explicit,1,0
+QEvasion_test_248,Ambivalent Reply,Ambivalent Reply,1,0.013158,0.953436,0.033407,Ambivalent Reply,Ambivalent Reply,General,Deflection,1,0
+QEvasion_test_249,Clear Reply,Ambivalent Reply,0,0.427321,0.543314,0.029364,Ambivalent Reply,Ambivalent Reply,Explicit,Explicit,1,0
+QEvasion_test_250,Clear Reply,Clear Non-Reply,0,0.181318,0.212543,0.606139,Clear Non-Reply,Clear Non-Reply,Claims ignorance,Explicit,1,1
+QEvasion_test_251,Ambivalent Reply,Ambivalent Reply,1,0.138093,0.757691,0.104216,Ambivalent Reply,Ambivalent Reply,Implicit,Declining to answer,1,0
+QEvasion_test_252,Clear Reply,Ambivalent Reply,0,0.175699,0.793296,0.031005,Ambivalent Reply,Ambivalent Reply,Dodging,Explicit,1,0
+QEvasion_test_253,Ambivalent Reply,Ambivalent Reply,1,0.023762,0.954051,0.022187,Ambivalent Reply,Ambivalent Reply,Implicit,Dodging,1,0
+QEvasion_test_254,Ambivalent Reply,Clear Non-Reply,0,0.003734,0.027357,0.968909,Clear Non-Reply,Clear Non-Reply,Declining to answer,Dodging,1,0
+QEvasion_test_255,Clear Reply,Ambivalent Reply,0,0.240112,0.732818,0.02707,Ambivalent Reply,Ambivalent Reply,General,Explicit,1,0
+QEvasion_test_256,Ambivalent Reply,Ambivalent Reply,1,0.057217,0.891795,0.050988,Ambivalent Reply,Ambivalent Reply,Implicit,Implicit,1,1
+QEvasion_test_257,Clear Reply,Ambivalent Reply,0,0.162214,0.800201,0.037584,Ambivalent Reply,Ambivalent Reply,Implicit,Explicit,1,0
+QEvasion_test_258,Clear Non-Reply,Clear Non-Reply,1,0.159715,0.057486,0.782799,Clear Non-Reply,Clear Non-Reply,Declining to answer,Declining to answer,1,0
+QEvasion_test_259,Clear Reply,Clear Reply,1,0.724418,0.251222,0.02436,Clear Reply,Clear Reply,Explicit,Explicit,1,0
+QEvasion_test_260,Clear Reply,Clear Non-Reply,0,0.032871,0.090285,0.876844,Clear Non-Reply,Clear Non-Reply,Declining to answer,Explicit,1,1
+QEvasion_test_261,Ambivalent Reply,Ambivalent Reply,1,0.413648,0.562181,0.024171,Ambivalent Reply,Ambivalent Reply,Explicit,Partial/half-answer,1,0
+QEvasion_test_262,Ambivalent Reply,Ambivalent Reply,1,0.035885,0.942711,0.021404,Ambivalent Reply,Ambivalent Reply,Implicit,Deflection,1,1
+QEvasion_test_263,Clear Non-Reply,Clear Non-Reply,1,0.035017,0.091348,0.873635,Clear Non-Reply,Clear Non-Reply,Claims ignorance,Claims ignorance,1,0
+QEvasion_test_264,Clear Non-Reply,Ambivalent Reply,0,0.098957,0.661127,0.239916,Ambivalent Reply,Ambivalent Reply,Implicit,Claims ignorance,1,0
+QEvasion_test_265,Clear Non-Reply,Ambivalent Reply,0,0.067619,0.770422,0.161959,Ambivalent Reply,Ambivalent Reply,Dodging,Declining to answer,1,1
+QEvasion_test_266,Ambivalent Reply,Ambivalent Reply,1,0.099027,0.880038,0.020934,Ambivalent Reply,Ambivalent Reply,Implicit,General,1,0
+QEvasion_test_267,Clear Reply,Ambivalent Reply,0,0.103307,0.812038,0.084655,Ambivalent Reply,Ambivalent Reply,Implicit,Explicit,1,0
+QEvasion_test_268,Clear Reply,Ambivalent Reply,0,0.189235,0.774726,0.036039,Ambivalent Reply,Ambivalent Reply,Implicit,Explicit,1,0
+QEvasion_test_269,Ambivalent Reply,Ambivalent Reply,1,0.371379,0.540403,0.088218,Ambivalent Reply,Ambivalent Reply,Explicit,Dodging,1,0
+QEvasion_test_270,Ambivalent Reply,Clear Reply,0,0.661886,0.322086,0.016028,Clear Reply,Clear Reply,Explicit,General,1,0
+QEvasion_test_271,Ambivalent Reply,Ambivalent Reply,1,0.075218,0.488592,0.43619,Ambivalent Reply,Ambivalent Reply,Claims ignorance,Deflection,1,0
+QEvasion_test_272,Ambivalent Reply,Ambivalent Reply,1,0.014699,0.967102,0.018199,Ambivalent Reply,Ambivalent Reply,Deflection,Implicit,1,1
+QEvasion_test_273,Ambivalent Reply,Ambivalent Reply,1,0.059311,0.913317,0.027372,Ambivalent Reply,Ambivalent Reply,Implicit,Deflection,1,1
+QEvasion_test_274,Ambivalent Reply,Ambivalent Reply,1,0.079365,0.869221,0.051415,Ambivalent Reply,Ambivalent Reply,Implicit,Dodging,1,0
+QEvasion_test_275,Ambivalent Reply,Ambivalent Reply,1,0.080995,0.688782,0.230223,Ambivalent Reply,Ambivalent Reply,General,Implicit,1,1
+QEvasion_test_276,Ambivalent Reply,Clear Non-Reply,0,0.034816,0.113753,0.851431,Clear Non-Reply,Clear Non-Reply,Claims ignorance,General,1,1
+QEvasion_test_277,Clear Non-Reply,Ambivalent Reply,0,0.082086,0.820458,0.097456,Ambivalent Reply,Ambivalent Reply,Implicit,Declining to answer,1,1
+QEvasion_test_278,Ambivalent Reply,Ambivalent Reply,1,0.080535,0.897695,0.021771,Ambivalent Reply,Ambivalent Reply,Deflection,Implicit,1,1
+QEvasion_test_279,Ambivalent Reply,Ambivalent Reply,1,0.158239,0.798167,0.043594,Ambivalent Reply,Ambivalent Reply,Implicit,Implicit,1,1
+QEvasion_test_280,Ambivalent Reply,Ambivalent Reply,1,0.066465,0.779815,0.15372,Ambivalent Reply,Ambivalent Reply,Dodging,Dodging,1,1
+QEvasion_test_281,Ambivalent Reply,Clear Reply,0,0.823225,0.159773,0.017002,Clear Reply,Clear Reply,Explicit,General,1,1
+QEvasion_test_282,Clear Reply,Clear Reply,1,0.93589,0.058443,0.005667,Clear Reply,Clear Reply,Explicit,Explicit,1,1
+QEvasion_test_283,Ambivalent Reply,Ambivalent Reply,1,0.045582,0.934113,0.020305,Ambivalent Reply,Ambivalent Reply,Implicit,Implicit,1,0
+QEvasion_test_284,Ambivalent Reply,Ambivalent Reply,1,0.01892,0.952238,0.028842,Ambivalent Reply,Ambivalent Reply,Dodging,Explicit,1,1
+QEvasion_test_285,Clear Non-Reply,Clear Non-Reply,1,0.041399,0.189988,0.768613,Clear Non-Reply,Clear Non-Reply,Claims ignorance,Clarification,1,0
+QEvasion_test_286,Ambivalent Reply,Ambivalent Reply,1,0.145501,0.582585,0.271914,Ambivalent Reply,Ambivalent Reply,General,Dodging,1,0
+QEvasion_test_287,Ambivalent Reply,Ambivalent Reply,1,0.141595,0.803412,0.054992,Ambivalent Reply,Ambivalent Reply,Implicit,Implicit,1,1
+QEvasion_test_288,Clear Non-Reply,Ambivalent Reply,0,0.111435,0.834565,0.054001,Ambivalent Reply,Ambivalent Reply,Dodging,Declining to answer,1,1
+QEvasion_test_289,Ambivalent Reply,Ambivalent Reply,1,0.082848,0.884897,0.032254,Ambivalent Reply,Ambivalent Reply,Dodging,Implicit,1,1
+QEvasion_test_290,Clear Reply,Ambivalent Reply,0,0.128264,0.842544,0.029192,Ambivalent Reply,Ambivalent Reply,Dodging,Explicit,1,0
+QEvasion_test_291,Clear Reply,Ambivalent Reply,0,0.41517,0.507294,0.077536,Ambivalent Reply,Ambivalent Reply,Explicit,Explicit,1,0
+QEvasion_test_292,Clear Reply,Ambivalent Reply,0,0.269325,0.706208,0.024467,Ambivalent Reply,Ambivalent Reply,Implicit,Explicit,1,0
+QEvasion_test_293,Clear Reply,Clear Reply,1,0.779598,0.13914,0.081261,Clear Reply,Clear Reply,Explicit,Explicit,1,1
+QEvasion_test_294,Ambivalent Reply,Ambivalent Reply,1,0.067357,0.882703,0.04994,Ambivalent Reply,Ambivalent Reply,Implicit,Implicit,1,1
+QEvasion_test_295,Ambivalent Reply,Ambivalent Reply,1,0.086766,0.874133,0.039101,Ambivalent Reply,Ambivalent Reply,Implicit,Implicit,1,1
+QEvasion_test_296,Ambivalent Reply,Ambivalent Reply,1,0.071186,0.90362,0.025194,Ambivalent Reply,Ambivalent Reply,General,General,1,0
+QEvasion_test_297,Ambivalent Reply,Clear Non-Reply,0,0.002511,0.052309,0.945181,Clear Non-Reply,Clear Non-Reply,Declining to answer,Dodging,1,0
+QEvasion_test_298,Clear Reply,Ambivalent Reply,0,0.16525,0.791054,0.043696,Ambivalent Reply,Ambivalent Reply,Dodging,Explicit,1,1
+QEvasion_test_299,Clear Reply,Clear Reply,1,0.92316,0.063489,0.013351,Clear Reply,Clear Reply,Explicit,Explicit,1,0
+QEvasion_test_300,Clear Non-Reply,Clear Non-Reply,1,0.017174,0.338007,0.644819,Clear Non-Reply,Clear Non-Reply,Clarification,Clarification,1,1
+QEvasion_test_301,Ambivalent Reply,Ambivalent Reply,1,0.164707,0.818361,0.016932,Ambivalent Reply,Ambivalent Reply,Deflection,Partial/half-answer,1,1
+QEvasion_test_302,Ambivalent Reply,Ambivalent Reply,1,0.11904,0.839607,0.041352,Ambivalent Reply,Ambivalent Reply,Implicit,Explicit,1,0
+QEvasion_test_303,Ambivalent Reply,Ambivalent Reply,1,0.249121,0.710631,0.040248,Ambivalent Reply,Ambivalent Reply,Implicit,Implicit,1,0
+QEvasion_test_304,Ambivalent Reply,Ambivalent Reply,1,0.146825,0.826934,0.026241,Ambivalent Reply,Ambivalent Reply,Implicit,Deflection,1,0
+QEvasion_test_305,Clear Reply,Ambivalent Reply,0,0.268924,0.641318,0.089758,Ambivalent Reply,Ambivalent Reply,Explicit,Explicit,1,0
+QEvasion_test_306,Ambivalent Reply,Ambivalent Reply,1,0.047226,0.930853,0.021921,Ambivalent Reply,Ambivalent Reply,Implicit,Implicit,1,0
+QEvasion_test_307,Clear Reply,Ambivalent Reply,0,0.019488,0.961094,0.019419,Ambivalent Reply,Ambivalent Reply,Dodging,Explicit,1,0

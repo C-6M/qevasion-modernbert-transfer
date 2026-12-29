@@ -1,0 +1,45 @@
+{
+  "dataset_name": "QEvasion",
+  "hf_repo": "ailsntua/QEvasion",
+  "text_a_col": "question",
+  "text_b_col": "interview_answer",
+  "label_col": "clarity_label",
+  "fine_label_col": "evasion_label",
+  "group_col": "url",
+  "secondary_group_cols": ["president", "title", "date"],
+  "canonical_classes": [
+    "Clear Reply",
+    "Ambivalent Reply",
+    "Clear Non-Reply"
+  ],
+  "raw_to_canonical": {
+    "Clear Reply": "Clear Reply",
+    "Ambivalent": "Ambivalent Reply",
+    "Ambivalent Reply": "Ambivalent Reply",
+    "Clear Non-Reply": "Clear Non-Reply"
+  },
+  "fine_classes": [
+    "Explicit",
+    "Implicit",
+    "Dodging",
+    "General",
+    "Deflection",
+    "Partial/half-answer",
+    "Declining to answer",
+    "Claims ignorance",
+    "Clarification"
+  ],
+  "fine_to_coarse": {
+    "Explicit": "Clear Reply",
+    "Implicit": "Ambivalent Reply",
+    "Dodging": "Ambivalent Reply",
+    "General": "Ambivalent Reply",
+    "Deflection": "Ambivalent Reply",
+    "Partial/half-answer": "Ambivalent Reply",
+    "Declining to answer": "Clear Non-Reply",
+    "Claims ignorance": "Clear Non-Reply",
+    "Clarification": "Clear Non-Reply"
+  },
+  "seed": 42,
+  "val_ratio": 0.15
+}

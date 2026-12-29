@@ -1,0 +1,31 @@
+================ [modernbert_short256] max_len=256, hier=False, lam_f=0.0, lam_cons=0.0, bs=8x2, dtype=torch.bfloat16 ================
+  Epoch 1/6 | loss=1.0201 | val_acc=0.6083 | val_MacroF1=0.4847 | 46.3s
+  Epoch 2/6 | loss=0.8637 | val_acc=0.6437 | val_MacroF1=0.5802 | 43.8s
+  Epoch 3/6 | loss=0.6613 | val_acc=0.6083 | val_MacroF1=0.5859 | 45.0s
+  Epoch 4/6 | loss=0.4359 | val_acc=0.6713 | val_MacroF1=0.6457 | 47.0s
+  Epoch 5/6 | loss=0.2523 | val_acc=0.6890 | val_MacroF1=0.6399 | 61.4s
+  Epoch 6/6 | loss=0.1842 | val_acc=0.6890 | val_MacroF1=0.6412 | 56.9s
+  Early stopping triggered at epoch 6 (best epoch=4, val_MacroF1=0.6457)
+  >>> [TEST modernbert_short256] Acc=0.6104 | Macro-P=0.5161 | Macro-R=0.5345 | Macro-F1=0.5208 | total=312.55s
+      Leakage Audit: Seen-URL Test (n=118) Macro-F1=0.4727 vs Unseen-URL Test (n=190) Macro-F1=0.5502
+================ [modernbert_long1536] max_len=1536, hier=False, lam_f=0.0, lam_cons=0.0, bs=4x4, dtype=torch.bfloat16 ================
+  Epoch 1/6 | loss=1.0174 | val_acc=0.6319 | val_MacroF1=0.4526 | 205.0s
+  Epoch 2/6 | loss=0.8646 | val_acc=0.6398 | val_MacroF1=0.5847 | 209.1s
+  Epoch 3/6 | loss=0.6603 | val_acc=0.6398 | val_MacroF1=0.6133 | 252.0s
+  Epoch 4/6 | loss=0.4032 | val_acc=0.6791 | val_MacroF1=0.6050 | 290.5s
+  Epoch 5/6 | loss=0.2305 | val_acc=0.6929 | val_MacroF1=0.6142 | 283.2s
+  Epoch 6/6 | loss=0.1797 | val_acc=0.7028 | val_MacroF1=0.6351 | 268.1s
+  >>> [TEST modernbert_long1536] Acc=0.6656 | Macro-P=0.5254 | Macro-R=0.5052 | Macro-F1=0.5139 | total=1542.11s
+      Leakage Audit: Seen-URL Test (n=118) Macro-F1=0.5176 vs Unseen-URL Test (n=190) Macro-F1=0.5112
+================ [modernbert_hier_mtl] max_len=1536, hier=True, lam_f=0.6, lam_cons=0.3, bs=4x4, dtype=torch.bfloat16 ================
+  Epoch 1/6 | loss=2.2609 | val_acc=0.5925 | val_MacroF1=0.3840 | coarse=0.3835, agg=0.3728, fine9=0.0894, cons=0.8898 | 240.2s
+  Epoch 2/6 | loss=2.0995 | val_acc=0.6516 | val_MacroF1=0.5494 | coarse=0.5485, agg=0.5406, fine9=0.1655, cons=0.9291 | 207.4s
+  Epoch 3/6 | loss=1.8070 | val_acc=0.6476 | val_MacroF1=0.5966 | coarse=0.5938, agg=0.5909, fine9=0.2953, cons=0.9213 | 225.4s
+  Epoch 4/6 | loss=1.3795 | val_acc=0.6890 | val_MacroF1=0.6239 | coarse=0.6194, agg=0.6194, fine9=0.3226, cons=0.9626 | 244.9s
+  Epoch 5/6 | loss=0.9516 | val_acc=0.6594 | val_MacroF1=0.6167 | coarse=0.5976, agg=0.6263, fine9=0.3420, cons=0.9626 | 209.7s
+  Epoch 6/6 | loss=0.7399 | val_acc=0.6496 | val_MacroF1=0.6074 | coarse=0.6001, agg=0.6117, fine9=0.3165, cons=0.9587 | 208.9s
+  Early stopping triggered at epoch 6 (best epoch=4, val_MacroF1=0.6239)
+  >>> [TEST modernbert_hier_mtl] Acc=0.7208 | Macro-P=0.6312 | Macro-R=0.5942 | Macro-F1=0.5942 | total=1361.27s
+      Hierarchy Breakdown: coarse_only F1=0.5799, fine_agg F1=0.5890, fused F1=0.5942, consistency=97.08%, 9-class fine F1=0.2722
+      Leakage Audit: Seen-URL Test (n=118) Macro-F1=0.4961 vs Unseen-URL Test (n=190) Macro-F1=0.6495
+=== ALL MODERNBERT VARIANTS COMPLETE ===

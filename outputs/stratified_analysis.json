@@ -1,0 +1,185 @@
+{
+  "best_modernbert_variant": "modernbert_hier_mtl",
+  "fine_grained_error_breakdown": [
+    {
+      "fine_label": "Explicit",
+      "n": 91,
+      "acc": 0.3956043956043956,
+      "err_rate": 0.6043956043956045
+    },
+    {
+      "fine_label": "Implicit",
+      "n": 60,
+      "acc": 0.95,
+      "err_rate": 0.050000000000000044
+    },
+    {
+      "fine_label": "Dodging",
+      "n": 54,
+      "acc": 0.8518518518518519,
+      "err_rate": 0.14814814814814814
+    },
+    {
+      "fine_label": "General",
+      "n": 52,
+      "acc": 0.8076923076923077,
+      "err_rate": 0.1923076923076923
+    },
+    {
+      "fine_label": "Deflection",
+      "n": 21,
+      "acc": 1.0,
+      "err_rate": 0.0
+    },
+    {
+      "fine_label": "Partial/half-answer",
+      "n": 6,
+      "acc": 1.0,
+      "err_rate": 0.0
+    },
+    {
+      "fine_label": "Declining to answer",
+      "n": 12,
+      "acc": 0.4166666666666667,
+      "err_rate": 0.5833333333333333
+    },
+    {
+      "fine_label": "Claims ignorance",
+      "n": 8,
+      "acc": 0.625,
+      "err_rate": 0.375
+    },
+    {
+      "fine_label": "Clarification",
+      "n": 4,
+      "acc": 1.0,
+      "err_rate": 0.0
+    }
+  ],
+  "stratified": {
+    "length_buckets": {
+      "TF-IDF+LR": {
+        "<100词 (短)": {
+          "n": 57,
+          "acc": 0.403509,
+          "macro_f1": 0.40677
+        },
+        "100–300词 (中)": {
+          "n": 99,
+          "acc": 0.424242,
+          "macro_f1": 0.368413
+        },
+        "300–600词 (长)": {
+          "n": 110,
+          "acc": 0.645455,
+          "macro_f1": 0.354863
+        },
+        ">600词 (超长)": {
+          "n": 42,
+          "acc": 0.619048,
+          "macro_f1": 0.289562
+        }
+      },
+      "ModernBERT-256": {
+        "<100词 (短)": {
+          "n": 57,
+          "acc": 0.508772,
+          "macro_f1": 0.479085
+        },
+        "100–300词 (中)": {
+          "n": 99,
+          "acc": 0.626263,
+          "macro_f1": 0.570126
+        },
+        "300–600词 (长)": {
+          "n": 110,
+          "acc": 0.618182,
+          "macro_f1": 0.389617
+        },
+        ">600词 (超长)": {
+          "n": 42,
+          "acc": 0.690476,
+          "macro_f1": 0.407223
+        }
+      },
+      "ModernBERT-1536": {
+        "<100词 (短)": {
+          "n": 57,
+          "acc": 0.596491,
+          "macro_f1": 0.572311
+        },
+        "100–300词 (中)": {
+          "n": 99,
+          "acc": 0.616162,
+          "macro_f1": 0.457787
+        },
+        "300–600词 (长)": {
+          "n": 110,
+          "acc": 0.7,
+          "macro_f1": 0.416327
+        },
+        ">600词 (超长)": {
+          "n": 42,
+          "acc": 0.785714,
+          "macro_f1": 0.393644
+        }
+      },
+      "ModernBERT-HierMTL": {
+        "<100词 (短)": {
+          "n": 57,
+          "acc": 0.666667,
+          "macro_f1": 0.645714
+        },
+        "100–300词 (中)": {
+          "n": 99,
+          "acc": 0.69697,
+          "macro_f1": 0.57637
+        },
+        "300–600词 (长)": {
+          "n": 110,
+          "acc": 0.709091,
+          "macro_f1": 0.468841
+        },
+        ">600词 (超长)": {
+          "n": 42,
+          "acc": 0.880952,
+          "macro_f1": 0.49232
+        }
+      }
+    },
+    "url_leakage": {
+      "TF-IDF+LR": {
+        "seen_url_n": 118,
+        "seen_url_macro_f1": 0.442165,
+        "seen_url_acc": 0.525424,
+        "unseen_url_n": 190,
+        "unseen_url_macro_f1": 0.435775,
+        "unseen_url_acc": 0.526316
+      },
+      "ModernBERT-256": {
+        "seen_url_n": 118,
+        "seen_url_macro_f1": 0.47265,
+        "seen_url_acc": 0.601695,
+        "unseen_url_n": 190,
+        "unseen_url_macro_f1": 0.550177,
+        "unseen_url_acc": 0.615789
+      },
+      "ModernBERT-1536": {
+        "seen_url_n": 118,
+        "seen_url_macro_f1": 0.517637,
+        "seen_url_acc": 0.686441,
+        "unseen_url_n": 190,
+        "unseen_url_macro_f1": 0.511167,
+        "unseen_url_acc": 0.652632
+      },
+      "ModernBERT-HierMTL": {
+        "seen_url_n": 118,
+        "seen_url_macro_f1": 0.496119,
+        "seen_url_acc": 0.694915,
+        "unseen_url_n": 190,
+        "unseen_url_macro_f1": 0.649465,
+        "unseen_url_acc": 0.736842
+      }
+    }
+  }
+}

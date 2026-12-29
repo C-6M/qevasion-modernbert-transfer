@@ -1,0 +1,16 @@
+﻿model,dataset,accuracy,macro_precision,macro_recall,macro_f1,notes
+Majority Baseline,QEvasion,0.668831,0.222944,0.333333,0.267185,恒预测 Ambivalent Reply
+Length-Only Shortcut (8 dims),QEvasion,0.551948,0.411867,0.435438,0.415417,仅用长度特征，揭示表面捷径
+TF-IDF (unigram) + LR,QEvasion,0.512987,0.399753,0.428763,0.408063,"balanced, [Q]/[A]"
+"TF-IDF (1,2-gram) + LR",QEvasion,0.525974,0.428473,0.453313,0.437106,"balanced, 50k词表"
+"TF-IDF (1,2-gram, unweighted)",QEvasion,0.685065,0.752905,0.400858,0.402547,不加权：高Acc但低Macro-F1
+BGE-small-en-v1.5 (Joint 384d) + LR,QEvasion,0.50974,0.410156,0.465901,0.416116,冻结句向量联合编码
+BGE-small-en-v1.5 (Bi-Interaction 1536d) + LR,QEvasion,0.571429,0.459988,0.463619,0.452691,"[u,v,|u-v|,u*v] 显式交互"
+ModernBERT-base (Short 256 tok),QEvasion,0.61039,0.516079,0.534535,0.520846,截断至256 tok（仅覆盖35.7%）
+ModernBERT-base (Long 1536 tok),QEvasion,0.665584,0.525407,0.505211,0.513913,ACL 2025原生RoPE长上下文（覆盖99.7%）
+ModernBERT-base (Long 1536 + Hier-MTL),QEvasion,0.720779,0.631161,0.594227,0.594246,长上下文+9类辅助头+粗细KL一致性
+EZ-STANCE Majority Baseline,EZ-STANCE,0.342267,0.114089,0.333333,0.169995,恒预测 FAVOR (3类近均衡)
+"EZ-STANCE TF-IDF (1,2-gram) + LR",EZ-STANCE,0.496666,0.493871,0.496247,0.493945,同流水线目标域词袋基线
+Direct Transfer: Zero-Shot 3->3 Proj,EZ-STANCE,0.410362,0.402736,0.401637,0.315468,QEvasion模型直投3类立场
+Direct Transfer: Frozen QEvasion Enc + LR,EZ-STANCE,0.593614,0.593701,0.591947,0.591894,冻结源域ModernBERT表征+线性探针
+Adapted ModernBERT-base (EZ-STANCE FT),EZ-STANCE,0.816491,0.816645,0.816325,0.816219,同架构目标域微调（零样本未见目标）

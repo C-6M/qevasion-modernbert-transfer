@@ -1,0 +1,586 @@
+{
+  "qevasion_meta": {
+    "dataset_name": "QEvasion",
+    "hf_repo": "ailsntua/QEvasion",
+    "train_fingerprint": "92ce491b290351cd",
+    "test_fingerprint": "e2c1f1e8906f8c90",
+    "retrieved_at": "2026-12-28 21:41:42",
+    "raw_columns": [
+      "title",
+      "date",
+      "president",
+      "url",
+      "question_order",
+      "interview_question",
+      "interview_answer",
+      "gpt3.5_summary",
+      "gpt3.5_prediction",
+      "question",
+      "annotator_id",
+      "annotator1",
+      "annotator2",
+      "annotator3",
+      "inaudible",
+      "multiple_questions",
+      "affirmative_questions",
+      "index",
+      "clarity_label",
+      "evasion_label"
+    ],
+    "n_train_full": 3448,
+    "n_train_sub": 2940,
+    "n_val": 508,
+    "n_test": 308,
+    "val_url_overlap_with_train_sub": 0,
+    "test_url_overlap_count": 118,
+    "test_url_overlap_ratio": 0.383117
+  },
+  "ezstance_meta": {
+    "dataset_name": "EZ-STANCE",
+    "subtask": "Subtask A (Target-based ZSSD, mixed noun-phrase + claim)",
+    "source": "Zhao & Caragea (ACL 2024), https://github.com/chenyez/EZ-STANCE",
+    "retrieved_at": "2026-12-28 21:41:42",
+    "raw_columns": [
+      "Keywords",
+      "Text",
+      "Target 1",
+      "Stance 1",
+      "seen?",
+      "Ori Text"
+    ],
+    "n_train": 32635,
+    "n_val": 6703,
+    "n_test": 7798,
+    "unique_targets_train": 26298,
+    "unique_targets_val": 6629,
+    "unique_targets_test": 7751,
+    "train_test_target_overlap": 0
+  },
+  "table1_stats": {
+    "qevasion_train": {
+      "samples": 3448,
+      "missing_core": 0,
+      "avg_q_words": 14.46,
+      "avg_a_words": 293.57,
+      "avg_q_chars": 84.5,
+      "avg_a_chars": 1663.32,
+      "avg_tokens": 389.76,
+      "max_a_words": 2117,
+      "max_tokens": 2527
+    },
+    "qevasion_test": {
+      "samples": 308,
+      "missing_core": 0,
+      "avg_q_words": 15.26,
+      "avg_a_words": 326.31,
+      "avg_q_chars": 88.48,
+      "avg_a_chars": 1856.25,
+      "avg_tokens": 426.41,
+      "max_a_words": 1309,
+      "max_tokens": 1627
+    },
+    "ezstance_train": {
+      "samples": 32635,
+      "missing_core": 0,
+      "avg_q_words": 11.69,
+      "avg_a_words": 40.02
+    },
+    "ezstance_val": {
+      "samples": 6703,
+      "missing_core": 0,
+      "avg_q_words": 13.12,
+      "avg_a_words": 39.98
+    },
+    "ezstance_test": {
+      "samples": 7798,
+      "missing_core": 0,
+      "avg_q_words": 13.47,
+      "avg_a_words": 39.68
+    }
+  },
+  "raw_missing_train": {
+    "title": {
+      "dtype": "str",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "date": {
+      "dtype": "str",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "president": {
+      "dtype": "str",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "url": {
+      "dtype": "str",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "question_order": {
+      "dtype": "int64",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "interview_question": {
+      "dtype": "str",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "interview_answer": {
+      "dtype": "str",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "gpt3.5_summary": {
+      "dtype": "str",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "gpt3.5_prediction": {
+      "dtype": "str",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "question": {
+      "dtype": "str",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "annotator_id": {
+      "dtype": "str",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "annotator1": {
+      "dtype": "str",
+      "null_count": 3448,
+      "null_rate": 1.0,
+      "empty_or_null_count": 3448,
+      "empty_or_null_rate": 1.0
+    },
+    "annotator2": {
+      "dtype": "str",
+      "null_count": 3448,
+      "null_rate": 1.0,
+      "empty_or_null_count": 3448,
+      "empty_or_null_rate": 1.0
+    },
+    "annotator3": {
+      "dtype": "str",
+      "null_count": 3448,
+      "null_rate": 1.0,
+      "empty_or_null_count": 3448,
+      "empty_or_null_rate": 1.0
+    },
+    "inaudible": {
+      "dtype": "bool",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "multiple_questions": {
+      "dtype": "bool",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "affirmative_questions": {
+      "dtype": "bool",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "index": {
+      "dtype": "int64",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "clarity_label": {
+      "dtype": "str",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "evasion_label": {
+      "dtype": "str",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    }
+  },
+  "raw_missing_test": {
+    "title": {
+      "dtype": "str",
+      "null_count": 308,
+      "null_rate": 1.0,
+      "empty_or_null_count": 308,
+      "empty_or_null_rate": 1.0
+    },
+    "date": {
+      "dtype": "str",
+      "null_count": 308,
+      "null_rate": 1.0,
+      "empty_or_null_count": 308,
+      "empty_or_null_rate": 1.0
+    },
+    "president": {
+      "dtype": "str",
+      "null_count": 308,
+      "null_rate": 1.0,
+      "empty_or_null_count": 308,
+      "empty_or_null_rate": 1.0
+    },
+    "url": {
+      "dtype": "str",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "question_order": {
+      "dtype": "int64",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "interview_question": {
+      "dtype": "str",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "interview_answer": {
+      "dtype": "str",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "gpt3.5_summary": {
+      "dtype": "str",
+      "null_count": 308,
+      "null_rate": 1.0,
+      "empty_or_null_count": 308,
+      "empty_or_null_rate": 1.0
+    },
+    "gpt3.5_prediction": {
+      "dtype": "str",
+      "null_count": 308,
+      "null_rate": 1.0,
+      "empty_or_null_count": 308,
+      "empty_or_null_rate": 1.0
+    },
+    "question": {
+      "dtype": "str",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "annotator_id": {
+      "dtype": "str",
+      "null_count": 308,
+      "null_rate": 1.0,
+      "empty_or_null_count": 308,
+      "empty_or_null_rate": 1.0
+    },
+    "annotator1": {
+      "dtype": "str",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "annotator2": {
+      "dtype": "str",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "annotator3": {
+      "dtype": "str",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "inaudible": {
+      "dtype": "bool",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "multiple_questions": {
+      "dtype": "bool",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "affirmative_questions": {
+      "dtype": "bool",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "index": {
+      "dtype": "int64",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "clarity_label": {
+      "dtype": "str",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 0,
+      "empty_or_null_rate": 0.0
+    },
+    "evasion_label": {
+      "dtype": "str",
+      "null_count": 0,
+      "null_rate": 0.0,
+      "empty_or_null_count": 308,
+      "empty_or_null_rate": 1.0
+    }
+  },
+  "duplicates": {
+    "train_exact_qa_dups": 58,
+    "test_exact_qa_dups": 0,
+    "train_test_exact_qa_overlap": 0
+  },
+  "clarity_dist_train": {
+    "Clear Reply": 1052,
+    "Ambivalent Reply": 2040,
+    "Clear Non-Reply": 356
+  },
+  "clarity_dist_val": {
+    "Clear Reply": 146,
+    "Ambivalent Reply": 309,
+    "Clear Non-Reply": 53
+  },
+  "clarity_dist_test": {
+    "Clear Reply": 79,
+    "Ambivalent Reply": 206,
+    "Clear Non-Reply": 23
+  },
+  "evasion_dist_train": {
+    "Explicit": 1052,
+    "Dodging": 706,
+    "Implicit": 488,
+    "General": 386,
+    "Deflection": 381,
+    "Declining to answer": 145,
+    "Claims ignorance": 119,
+    "Clarification": 92,
+    "Partial/half-answer": 79
+  },
+  "evasion_dist_test_majority": {
+    "Explicit": 91,
+    "Implicit": 60,
+    "Dodging": 54,
+    "General": 52,
+    "Deflection": 21,
+    "Declining to answer": 12,
+    "Claims ignorance": 8,
+    "Partial/half-answer": 6,
+    "Clarification": 4
+  },
+  "hierarchy_consistency": {
+    "train_fine_to_coarse_exact_match": 1.0,
+    "test_majority_fine_to_coarse_match": 0.957792,
+    "test_annotator_agreement_counts": {
+      "1": 33,
+      "2": 150,
+      "3": 125
+    },
+    "train_crosstab": {
+      "Ambivalent Reply": {
+        "Claims ignorance": 0,
+        "Clarification": 0,
+        "Declining to answer": 0,
+        "Deflection": 381,
+        "Dodging": 706,
+        "Explicit": 0,
+        "General": 386,
+        "Implicit": 488,
+        "Partial/half-answer": 79
+      },
+      "Clear Non-Reply": {
+        "Claims ignorance": 119,
+        "Clarification": 92,
+        "Declining to answer": 145,
+        "Deflection": 0,
+        "Dodging": 0,
+        "Explicit": 0,
+        "General": 0,
+        "Implicit": 0,
+        "Partial/half-answer": 0
+      },
+      "Clear Reply": {
+        "Claims ignorance": 0,
+        "Clarification": 0,
+        "Declining to answer": 0,
+        "Deflection": 0,
+        "Dodging": 0,
+        "Explicit": 1052,
+        "General": 0,
+        "Implicit": 0,
+        "Partial/half-answer": 0
+      }
+    }
+  },
+  "leakage_audit": {
+    "president_train": {
+      "Donald J. Trump": 1325,
+      "Barack Obama": 1010,
+      "George W. Bush": 714,
+      "Joseph R. Biden": 399
+    },
+    "president_test": {
+      "MISSING": 308
+    },
+    "train_unique_urls": 287,
+    "test_unique_urls": 56,
+    "overlapping_urls_count": 39,
+    "test_samples_from_overlapping_urls": 118,
+    "test_overlap_pct": 38.31
+  },
+  "length_by_clarity_train": {
+    "Clear Reply": {
+      "count": 1052,
+      "pct": 30.51,
+      "q_words_mean": 13.45,
+      "q_words_median": 12.0,
+      "a_words_mean": 272.04,
+      "a_words_median": 194.0,
+      "a_words_p90": 641.0,
+      "tok_len_mean": 363.03,
+      "tok_len_median": 276.5,
+      "tok_gt_512_pct": 26.05
+    },
+    "Ambivalent Reply": {
+      "count": 2040,
+      "pct": 59.16,
+      "q_words_mean": 15.3,
+      "q_words_median": 14.0,
+      "a_words_mean": 331.86,
+      "a_words_median": 243.5,
+      "a_words_p90": 753.2,
+      "tok_len_mean": 437.28,
+      "tok_len_median": 335.5,
+      "tok_gt_512_pct": 33.73
+    },
+    "Clear Non-Reply": {
+      "count": 356,
+      "pct": 10.32,
+      "q_words_mean": 12.63,
+      "q_words_median": 11.0,
+      "a_words_mean": 137.81,
+      "a_words_median": 39.5,
+      "a_words_p90": 382.5,
+      "tok_len_mean": 196.5,
+      "tok_len_median": 73.5,
+      "tok_gt_512_pct": 10.11
+    }
+  },
+  "modernbert_truncation_coverage": {
+    "256": {
+      "train_covered_pct": 46.4,
+      "train_truncated_pct": 53.6,
+      "test_covered_pct": 35.71,
+      "test_truncated_pct": 64.29
+    },
+    "512": {
+      "train_covered_pct": 71.06,
+      "train_truncated_pct": 28.94,
+      "test_covered_pct": 66.88,
+      "test_truncated_pct": 33.12
+    },
+    "1024": {
+      "train_covered_pct": 93.27,
+      "train_truncated_pct": 6.73,
+      "test_covered_pct": 94.81,
+      "test_truncated_pct": 5.19
+    },
+    "1536": {
+      "train_covered_pct": 98.52,
+      "train_truncated_pct": 1.48,
+      "test_covered_pct": 99.68,
+      "test_truncated_pct": 0.32
+    },
+    "2048": {
+      "train_covered_pct": 99.74,
+      "train_truncated_pct": 0.26,
+      "test_covered_pct": 100.0,
+      "test_truncated_pct": 0.0
+    }
+  },
+  "ezstance_summary": {
+    "n_train": 32635,
+    "n_val": 6703,
+    "n_test": 7798,
+    "train_labels": {
+      "FAVOR": 11217,
+      "AGAINST": 10741,
+      "NONE": 10677
+    },
+    "val_labels": {
+      "FAVOR": 2322,
+      "NONE": 2278,
+      "AGAINST": 2103
+    },
+    "test_labels": {
+      "FAVOR": 2669,
+      "NONE": 2653,
+      "AGAINST": 2476
+    },
+    "train_avg_a_words": 11.69,
+    "train_avg_b_words": 40.02,
+    "test_avg_a_words": 13.47,
+    "test_avg_b_words": 39.68,
+    "train_avg_a_chars": 75.24,
+    "train_avg_b_chars": 231.05,
+    "test_avg_a_chars": 87.54,
+    "test_avg_b_chars": 232.43,
+    "train_test_target_overlap": 0
+  }
+}

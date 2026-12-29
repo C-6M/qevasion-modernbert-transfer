@@ -1,0 +1,21 @@
+{
+  "dataset_name": "EZ-STANCE",
+  "subtask": "Subtask A (Target-based ZSSD, mixed noun-phrase + claim)",
+  "source": "Zhao & Caragea (ACL 2024), https://github.com/chenyez/EZ-STANCE",
+  "local_dir": "data/ezstance_official/subtaskA/mixed",
+  "text_a_col": "Target 1",
+  "text_b_col": "Text",
+  "label_col": "Stance 1",
+  "group_col": "Keywords",
+  "canonical_classes": [
+    "FAVOR",
+    "AGAINST",
+    "NONE"
+  ],
+  "raw_to_canonical": {
+    "FAVOR": "FAVOR",
+    "AGAINST": "AGAINST",
+    "NONE": "NONE"
+  },
+  "seed": 42
+}

@@ -1,0 +1,1234 @@
+[
+  {
+    "id": "QEvasion_test_32",
+    "question": "Why would you agree with Senator McCain or Senator Obama?",
+    "answer": "No, I appreciate you trying to drag me in the '08 race. And this is the first attempt to do so, and I can understand why you would want to do that.I will tell you that, first of all, the American people have got to understand that here in the White House, we are concerned about high gasoline prices. We're concerned about high food prices. We're concerned about people staying in their homes. And we're concerned about student loans, just like I described. And Congress can be helpful. Congress, they can show leadership by dealing with these issues.And we'll consider interesting ideas. But, Jim, what I'm not going to do is jump right in the middle of a Presidential campaign. We'll let the candidates argue out their ideas.",
+    "answer_words": 128,
+    "gold": "Clear Non-Reply",
+    "gold_fine_maj": "Declining to answer",
+    "fine_agreement": 2,
+    "pred_best": "Ambivalent Reply",
+    "pred_fine_9class": "Dodging",
+    "pred_tfidf": "Ambivalent Reply",
+    "probs_best": {
+      "Clear Reply": 0.0915,
+      "Ambivalent Reply": 0.8844,
+      "Clear Non-Reply": 0.0241
+    },
+    "in_train_url": 1,
+    "modernbert_top_saliency_tokens": [
+      {
+        "token": "no",
+        "saliency": 0.0426
+      },
+      {
+        "token": "you",
+        "saliency": 0.0331
+      },
+      {
+        "token": "race",
+        "saliency": 0.0262
+      },
+      {
+        "token": "obama",
+        "saliency": 0.0261
+      },
+      {
+        "token": "why",
+        "saliency": 0.0245
+      },
+      {
+        "token": "agree",
+        "saliency": 0.0211
+      },
+      {
+        "token": "drag",
+        "saliency": 0.0205
+      },
+      {
+        "token": "appreciate",
+        "saliency": 0.0204
+      }
+    ],
+    "tfidf_pred_class_top_terms": {
+      "top_pos": [
+        {
+          "term": "and",
+          "contrib": 0.0329,
+          "weight": 0.697
+        },
+        {
+          "term": "first",
+          "contrib": 0.0313,
+          "weight": 0.5163
+        },
+        {
+          "term": "ideas",
+          "contrib": 0.0277,
+          "weight": 0.2303
+        },
+        {
+          "term": "of all",
+          "contrib": 0.0276,
+          "weight": 0.6091
+        },
+        {
+          "term": "agree",
+          "contrib": 0.0252,
+          "weight": 0.4684
+        },
+        {
+          "term": "you would",
+          "contrib": 0.0251,
+          "weight": 0.3282
+        }
+      ],
+      "top_neg": [
+        {
+          "term": "a no",
+          "contrib": -0.0651,
+          "weight": -1.1756
+        },
+        {
+          "term": "no i",
+          "contrib": -0.0323,
+          "weight": -0.5328
+        },
+        {
+          "term": "ll let",
+          "contrib": -0.0314,
+          "weight": -0.3631
+        }
+      ]
+    },
+    "tfidf_gold_class_top_terms": {
+      "top_pos": [
+        {
+          "term": "m not",
+          "contrib": 0.0693,
+          "weight": 1.4673
+        },
+        {
+          "term": "you",
+          "contrib": 0.0507,
+          "weight": 1.1976
+        },
+        {
+          "term": "ll let",
+          "contrib": 0.043,
+          "weight": 0.4979
+        },
+        {
+          "term": "not going",
+          "contrib": 0.0365,
+          "weight": 0.8093
+        },
+        {
+          "term": "to",
+          "contrib": 0.0359,
+          "weight": 0.8029
+        },
+        {
+          "term": "will tell",
+          "contrib": 0.0324,
+          "weight": 0.4579
+        }
+      ],
+      "top_neg": [
+        {
+          "term": "a no",
+          "contrib": -0.0816,
+          "weight": -1.4732
+        },
+        {
+          "term": "and",
+          "contrib": -0.0564,
+          "weight": -1.1955
+        },
+        {
+          "term": "we",
+          "contrib": -0.0515,
+          "weight": -0.9468
+        }
+      ]
+    }
+  },
+  {
+    "id": "QEvasion_test_97",
+    "question": "Mr. President, your joint statement on missile defense is still far short of a deal for Russian support or even acquiescence on this project. Isn't this just a matter of kicking the can down the road, in the twilight of both of your terms, to a new U.S. administration that may or may not even support it?",
+    "answer": "I think I just explained how far we have come on this issue. This is a concept that I talked to Vladimir about a while ago, and we have come a long way. Read the document, and read what it says. It clearly talks about a strategic relationship. It talks about the need for transparency and confidence-building measures. It is a really good opportunity to put a framework in place for our nations to work together.Now, you can cynically say, it's kicking the can down the road. I don't appreciate that, because this is an important part of my belief that it's necessary to protect ourselves. And I have worked—reached out to Vladimir Putin. I knew this was of concern to him, and I have used my relationship with him to try to get something in place that causes Russia to be comfortable with it.Is it going to happen immediately? No, it's not going to happen immediately. But is this a good opportunity to work together? You bet it is—for the common good. And so I feel comfortable with it, and I think it is—you know, I happen to believe it is a significant breakthrough, simply because I've been very much involved with this issue and know how far it's come. What could convince Russia that this system is not aimed against our nation? I would like to point out several elements here. First, the first—the best thing to do is to work jointly on a global missile defense, with an equal, democratic-style access to managing such a system. This is what George was just talking about when he said that, at the technological level, certain exchanges made it possible— information exchange may be possible. We can work jointly if we launch such joint work with equal democratic access to managing the system. This will be the best guarantee of the security of all.If we fail to do it at this point, then we will insist that the system, the transparency that we talk about, verification matters, could be objective and could work on—could function on an ongoing basis, on a permanent basis, with the help of experts that should be present at those sites on a permanent basis. This is the answer to the first part of your question.As far as NATO enlargement is concerned, we talked about it at length earlier today. I reaffirmed Russia's position on this count. I believe that in order to improve relations with Russia, it is necessary not to pull the former Soviet republics into political/military blocs, but to develop relations with Russia itself. And then the actions of the bloc, of this or that issue, in a few years will not be perceived so acutely in this country, as is the case today.As far as enlargement is concerned, technical enlargement of NATO, I believe that this is a policy which is in conformity with a former, old logic, when Russia was perceived as an adversary, which is no longer the case today. As Churchill said, If you can't change the subject, it is a sign of radicalism.",
+    "answer_words": 515,
+    "gold": "Clear Reply",
+    "gold_fine_maj": "Explicit",
+    "fine_agreement": 2,
+    "pred_best": "Ambivalent Reply",
+    "pred_fine_9class": "Implicit",
+    "pred_tfidf": "Ambivalent Reply",
+    "probs_best": {
+      "Clear Reply": 0.0512,
+      "Ambivalent Reply": 0.9284,
+      "Clear Non-Reply": 0.0204
+    },
+    "in_train_url": 1,
+    "modernbert_top_saliency_tokens": [
+      {
+        "token": "acquiescence",
+        "saliency": 0.0313
+      },
+      {
+        "token": "project",
+        "saliency": 0.0229
+      },
+      {
+        "token": "president",
+        "saliency": 0.0182
+      },
+      {
+        "token": "missile",
+        "saliency": 0.0139
+      },
+      {
+        "token": "kicking",
+        "saliency": 0.0125
+      },
+      {
+        "token": "isn't",
+        "saliency": 0.0125
+      },
+      {
+        "token": "far",
+        "saliency": 0.0124
+      },
+      {
+        "token": "your",
+        "saliency": 0.0123
+      }
+    ],
+    "tfidf_pred_class_top_terms": {
+      "top_pos": [
+        {
+          "term": "believe",
+          "contrib": 0.0312,
+          "weight": 0.7686
+        },
+        {
+          "term": "this",
+          "contrib": 0.0278,
+          "weight": 0.6372
+        },
+        {
+          "term": "nato",
+          "contrib": 0.0256,
+          "weight": 0.4975
+        },
+        {
+          "term": "and",
+          "contrib": 0.0209,
+          "weight": 0.697
+        },
+        {
+          "term": "such",
+          "contrib": 0.0208,
+          "weight": 0.4652
+        },
+        {
+          "term": "first",
+          "contrib": 0.0195,
+          "weight": 0.5163
+        }
+      ],
+      "top_neg": [
+        {
+          "term": "support",
+          "contrib": -0.0258,
+          "weight": -0.6099
+        },
+        {
+          "term": "today",
+          "contrib": -0.0234,
+          "weight": -0.4798
+        },
+        {
+          "term": "a i",
+          "contrib": -0.0223,
+          "weight": -1.095
+        }
+      ]
+    },
+    "tfidf_gold_class_top_terms": {
+      "top_pos": [
+        {
+          "term": "no",
+          "contrib": 0.0397,
+          "weight": 1.4621
+        },
+        {
+          "term": "come",
+          "contrib": 0.0257,
+          "weight": 0.6078
+        },
+        {
+          "term": "today",
+          "contrib": 0.0231,
+          "weight": 0.4749
+        },
+        {
+          "term": "we",
+          "contrib": 0.0203,
+          "weight": 0.6723
+        },
+        {
+          "term": "the case",
+          "contrib": 0.0191,
+          "weight": 0.3653
+        },
+        {
+          "term": "basis",
+          "contrib": 0.0191,
+          "weight": 0.2798
+        }
+      ],
+      "top_neg": [
+        {
+          "term": "what",
+          "contrib": -0.0246,
+          "weight": -1.08
+        },
+        {
+          "term": "nato",
+          "contrib": -0.0232,
+          "weight": -0.4513
+        },
+        {
+          "term": "of your",
+          "contrib": -0.0199,
+          "weight": -0.3684
+        }
+      ]
+    }
+  },
+  {
+    "id": "QEvasion_test_260",
+    "question": "The question Q is asking if the person being addressed voted in the Texas primary.",
+    "answer": "I did, and I'm not telling you who. [] Thank you.",
+    "answer_words": 11,
+    "gold": "Clear Reply",
+    "gold_fine_maj": "Explicit",
+    "fine_agreement": 2,
+    "pred_best": "Clear Non-Reply",
+    "pred_fine_9class": "Declining to answer",
+    "pred_tfidf": "Clear Non-Reply",
+    "probs_best": {
+      "Clear Reply": 0.0329,
+      "Ambivalent Reply": 0.0903,
+      "Clear Non-Reply": 0.8768
+    },
+    "in_train_url": 1,
+    "modernbert_top_saliency_tokens": [
+      {
+        "token": "who",
+        "saliency": 0.0661
+      },
+      {
+        "token": "you",
+        "saliency": 0.0592
+      },
+      {
+        "token": "primary",
+        "saliency": 0.0525
+      },
+      {
+        "token": "did",
+        "saliency": 0.0481
+      },
+      {
+        "token": "question",
+        "saliency": 0.0395
+      },
+      {
+        "token": "voted",
+        "saliency": 0.039
+      },
+      {
+        "token": "telling",
+        "saliency": 0.0383
+      },
+      {
+        "token": "i'm",
+        "saliency": 0.0362
+      }
+    ],
+    "tfidf_pred_class_top_terms": {
+      "top_pos": [
+        {
+          "term": "a i",
+          "contrib": 0.2061,
+          "weight": 1.9194
+        },
+        {
+          "term": "m not",
+          "contrib": 0.1833,
+          "weight": 1.4673
+        },
+        {
+          "term": "question",
+          "contrib": 0.1409,
+          "weight": 1.4935
+        },
+        {
+          "term": "the question",
+          "contrib": 0.1059,
+          "weight": 0.74
+        },
+        {
+          "term": "q is",
+          "contrib": 0.1028,
+          "weight": 0.6955
+        },
+        {
+          "term": "you",
+          "contrib": 0.0951,
+          "weight": 1.1976
+        }
+      ],
+      "top_neg": [
+        {
+          "term": "i did",
+          "contrib": -0.1146,
+          "weight": -0.7298
+        },
+        {
+          "term": "did",
+          "contrib": -0.0906,
+          "weight": -0.9073
+        },
+        {
+          "term": "asking if",
+          "contrib": -0.0651,
+          "weight": -0.2172
+        }
+      ]
+    },
+    "tfidf_gold_class_top_terms": {
+      "top_pos": [
+        {
+          "term": "i did",
+          "contrib": 0.0953,
+          "weight": 0.607
+        },
+        {
+          "term": "asking if",
+          "contrib": 0.0739,
+          "weight": 0.2466
+        },
+        {
+          "term": "did",
+          "contrib": 0.0616,
+          "weight": 0.617
+        },
+        {
+          "term": "if the",
+          "contrib": 0.0436,
+          "weight": 0.2877
+        },
+        {
+          "term": "and i",
+          "contrib": 0.0314,
+          "weight": 0.4688
+        },
+        {
+          "term": "voted",
+          "contrib": 0.0257,
+          "weight": 0.1238
+        }
+      ],
+      "top_neg": [
+        {
+          "term": "m not",
+          "contrib": -0.1068,
+          "weight": -0.8548
+        },
+        {
+          "term": "a i",
+          "contrib": -0.0885,
+          "weight": -0.8244
+        },
+        {
+          "term": "question",
+          "contrib": -0.0745,
+          "weight": -0.7898
+        }
+      ]
+    }
+  },
+  {
+    "id": "QEvasion_test_206",
+    "question": "Is that a make-or-break issue for you, in terms of domestic politics?",
+    "answer": "I already have.",
+    "answer_words": 3,
+    "gold": "Ambivalent Reply",
+    "gold_fine_maj": "Dodging",
+    "fine_agreement": 3,
+    "pred_best": "Clear Reply",
+    "pred_fine_9class": "Explicit",
+    "pred_tfidf": "Clear Non-Reply",
+    "probs_best": {
+      "Clear Reply": 0.7907,
+      "Ambivalent Reply": 0.1875,
+      "Clear Non-Reply": 0.0218
+    },
+    "in_train_url": 0,
+    "modernbert_top_saliency_tokens": [
+      {
+        "token": "have",
+        "saliency": 0.1084
+      },
+      {
+        "token": "make-or-break",
+        "saliency": 0.1037
+      },
+      {
+        "token": "already",
+        "saliency": 0.0594
+      },
+      {
+        "token": "you",
+        "saliency": 0.0516
+      },
+      {
+        "token": "politics",
+        "saliency": 0.0498
+      },
+      {
+        "token": "issue",
+        "saliency": 0.0419
+      },
+      {
+        "token": "terms",
+        "saliency": 0.0204
+      },
+      {
+        "token": "domestic",
+        "saliency": 0.0166
+      }
+    ],
+    "tfidf_pred_class_top_terms": {
+      "top_pos": [
+        {
+          "term": "a i",
+          "contrib": 0.2492,
+          "weight": 1.9194
+        },
+        {
+          "term": "q is",
+          "contrib": 0.1243,
+          "weight": 0.6955
+        },
+        {
+          "term": "a",
+          "contrib": 0.0789,
+          "weight": 0.9684
+        },
+        {
+          "term": "you",
+          "contrib": 0.0679,
+          "weight": 1.1976
+        },
+        {
+          "term": "make",
+          "contrib": 0.0563,
+          "weight": 0.5823
+        },
+        {
+          "term": "q",
+          "contrib": 0.0476,
+          "weight": 0.989
+        }
+      ],
+      "top_neg": [
+        {
+          "term": "you in",
+          "contrib": -0.0629,
+          "weight": -0.2497
+        },
+        {
+          "term": "domestic",
+          "contrib": -0.0451,
+          "weight": -0.1867
+        },
+        {
+          "term": "for you",
+          "contrib": -0.0371,
+          "weight": -0.1617
+        }
+      ]
+    },
+    "tfidf_gold_class_top_terms": {
+      "top_pos": [
+        {
+          "term": "domestic",
+          "contrib": 0.0422,
+          "weight": 0.1746
+        },
+        {
+          "term": "issue for",
+          "contrib": 0.0312,
+          "weight": 0.113
+        },
+        {
+          "term": "break",
+          "contrib": 0.0296,
+          "weight": 0.1191
+        },
+        {
+          "term": "that",
+          "contrib": 0.0275,
+          "weight": 0.484
+        },
+        {
+          "term": "of",
+          "contrib": 0.0228,
+          "weight": 0.393
+        },
+        {
+          "term": "is",
+          "contrib": 0.0218,
+          "weight": 0.3568
+        }
+      ],
+      "top_neg": [
+        {
+          "term": "a i",
+          "contrib": -0.1421,
+          "weight": -1.095
+        },
+        {
+          "term": "q is",
+          "contrib": -0.0808,
+          "weight": -0.4517
+        },
+        {
+          "term": "a",
+          "contrib": -0.043,
+          "weight": -0.5285
+        }
+      ]
+    }
+  },
+  {
+    "id": "QEvasion_test_119",
+    "question": "Have you spoken directly with Prime Ministers Olmert and Siniora?",
+    "answer": "Because Condi is handling those conversations, and she's doing a fine job of doing so.Yes.",
+    "answer_words": 15,
+    "gold": "Ambivalent Reply",
+    "gold_fine_maj": "Implicit",
+    "fine_agreement": 3,
+    "pred_best": "Clear Reply",
+    "pred_fine_9class": "Explicit",
+    "pred_tfidf": "Clear Reply",
+    "probs_best": {
+      "Clear Reply": 0.9169,
+      "Ambivalent Reply": 0.0746,
+      "Clear Non-Reply": 0.0085
+    },
+    "in_train_url": 0,
+    "modernbert_top_saliency_tokens": [
+      {
+        "token": "so.yes",
+        "saliency": 0.0946
+      },
+      {
+        "token": "siniora",
+        "saliency": 0.0878
+      },
+      {
+        "token": "condi",
+        "saliency": 0.0512
+      },
+      {
+        "token": "olmert",
+        "saliency": 0.0482
+      },
+      {
+        "token": "conversations",
+        "saliency": 0.0408
+      },
+      {
+        "token": "she's",
+        "saliency": 0.0394
+      },
+      {
+        "token": "because",
+        "saliency": 0.0302
+      },
+      {
+        "token": "ministers",
+        "saliency": 0.0274
+      }
+    ],
+    "tfidf_pred_class_top_terms": {
+      "top_pos": [
+        {
+          "term": "yes",
+          "contrib": 0.2211,
+          "weight": 2.9009
+        },
+        {
+          "term": "fine",
+          "contrib": 0.0574,
+          "weight": 0.4026
+        },
+        {
+          "term": "q have",
+          "contrib": 0.0495,
+          "weight": 0.2909
+        },
+        {
+          "term": "so yes",
+          "contrib": 0.0485,
+          "weight": 0.2761
+        },
+        {
+          "term": "she",
+          "contrib": 0.0431,
+          "weight": 0.3405
+        },
+        {
+          "term": "doing a",
+          "contrib": 0.0408,
+          "weight": 0.2658
+        }
+      ],
+      "top_neg": [
+        {
+          "term": "with prime",
+          "contrib": -0.033,
+          "weight": -0.1889
+        },
+        {
+          "term": "you",
+          "contrib": -0.0279,
+          "weight": -0.7516
+        },
+        {
+          "term": "a",
+          "contrib": -0.0234,
+          "weight": -0.4399
+        }
+      ]
+    },
+    "tfidf_gold_class_top_terms": {
+      "top_pos": [
+        {
+          "term": "and",
+          "contrib": 0.0446,
+          "weight": 0.697
+        },
+        {
+          "term": "doing",
+          "contrib": 0.0415,
+          "weight": 0.3213
+        },
+        {
+          "term": "and she",
+          "contrib": 0.0203,
+          "weight": 0.1145
+        },
+        {
+          "term": "with prime",
+          "contrib": 0.0186,
+          "weight": 0.1063
+        },
+        {
+          "term": "doing so",
+          "contrib": 0.0184,
+          "weight": 0.1169
+        },
+        {
+          "term": "spoken",
+          "contrib": 0.0179,
+          "weight": 0.1126
+        }
+      ],
+      "top_neg": [
+        {
+          "term": "q have",
+          "contrib": -0.071,
+          "weight": -0.4173
+        },
+        {
+          "term": "yes",
+          "contrib": -0.0495,
+          "weight": -0.65
+        },
+        {
+          "term": "directly",
+          "contrib": -0.0413,
+          "weight": -0.2689
+        }
+      ]
+    }
+  },
+  {
+    "id": "QEvasion_test_254",
+    "question": "Do you see a risk of triggering a wider war?",
+    "answer": "I thought you were going to ask me about the pig.",
+    "answer_words": 11,
+    "gold": "Ambivalent Reply",
+    "gold_fine_maj": "Dodging",
+    "fine_agreement": 3,
+    "pred_best": "Clear Non-Reply",
+    "pred_fine_9class": "Declining to answer",
+    "pred_tfidf": "Clear Non-Reply",
+    "probs_best": {
+      "Clear Reply": 0.0037,
+      "Ambivalent Reply": 0.0274,
+      "Clear Non-Reply": 0.9689
+    },
+    "in_train_url": 0,
+    "modernbert_top_saliency_tokens": [
+      {
+        "token": "war",
+        "saliency": 0.0826
+      },
+      {
+        "token": "pig",
+        "saliency": 0.073
+      },
+      {
+        "token": "you",
+        "saliency": 0.0594
+      },
+      {
+        "token": "risk",
+        "saliency": 0.0463
+      },
+      {
+        "token": "ask",
+        "saliency": 0.0442
+      },
+      {
+        "token": "triggering",
+        "saliency": 0.0401
+      },
+      {
+        "token": "see",
+        "saliency": 0.0319
+      },
+      {
+        "token": "about",
+        "saliency": 0.031
+      }
+    ],
+    "tfidf_pred_class_top_terms": {
+      "top_pos": [
+        {
+          "term": "a i",
+          "contrib": 0.2482,
+          "weight": 1.9194
+        },
+        {
+          "term": "you",
+          "contrib": 0.1145,
+          "weight": 1.1976
+        },
+        {
+          "term": "war a",
+          "contrib": 0.1038,
+          "weight": 0.3727
+        },
+        {
+          "term": "a",
+          "contrib": 0.0974,
+          "weight": 0.9684
+        },
+        {
+          "term": "me",
+          "contrib": 0.079,
+          "weight": 0.7854
+        },
+        {
+          "term": "about the",
+          "contrib": 0.0712,
+          "weight": 0.5499
+        }
+      ],
+      "top_neg": [
+        {
+          "term": "do you",
+          "contrib": -0.0839,
+          "weight": -0.6674
+        },
+        {
+          "term": "you were",
+          "contrib": -0.0717,
+          "weight": -0.3148
+        },
+        {
+          "term": "q do",
+          "contrib": -0.0619,
+          "weight": -0.3717
+        }
+      ]
+    },
+    "tfidf_gold_class_top_terms": {
+      "top_pos": [
+        {
+          "term": "do you",
+          "contrib": 0.0708,
+          "weight": 0.5631
+        },
+        {
+          "term": "q do",
+          "contrib": 0.0598,
+          "weight": 0.3593
+        },
+        {
+          "term": "see",
+          "contrib": 0.0371,
+          "weight": 0.3753
+        },
+        {
+          "term": "you were",
+          "contrib": 0.0352,
+          "weight": 0.1548
+        },
+        {
+          "term": "were",
+          "contrib": 0.029,
+          "weight": 0.28
+        },
+        {
+          "term": "me about",
+          "contrib": 0.0279,
+          "weight": 0.0974
+        }
+      ],
+      "top_neg": [
+        {
+          "term": "a i",
+          "contrib": -0.1416,
+          "weight": -1.095
+        },
+        {
+          "term": "war a",
+          "contrib": -0.0676,
+          "weight": -0.2428
+        },
+        {
+          "term": "a",
+          "contrib": -0.0531,
+          "weight": -0.5285
+        }
+      ]
+    }
+  },
+  {
+    "id": "QEvasion_test_307",
+    "question": "Why shouldn't Americans see the U.S. policy regarding North Korea as a failed one?",
+    "answer": "Because it takes time to get things done.",
+    "answer_words": 8,
+    "gold": "Clear Reply",
+    "gold_fine_maj": "Explicit",
+    "fine_agreement": 2,
+    "pred_best": "Ambivalent Reply",
+    "pred_fine_9class": "Dodging",
+    "pred_tfidf": "Clear Non-Reply",
+    "probs_best": {
+      "Clear Reply": 0.0195,
+      "Ambivalent Reply": 0.9611,
+      "Clear Non-Reply": 0.0194
+    },
+    "in_train_url": 0,
+    "modernbert_top_saliency_tokens": [
+      {
+        "token": "u.s",
+        "saliency": 0.0624
+      },
+      {
+        "token": "one",
+        "saliency": 0.0589
+      },
+      {
+        "token": "done",
+        "saliency": 0.0559
+      },
+      {
+        "token": "failed",
+        "saliency": 0.0432
+      },
+      {
+        "token": "policy",
+        "saliency": 0.0408
+      },
+      {
+        "token": "shouldn't",
+        "saliency": 0.0386
+      },
+      {
+        "token": "korea",
+        "saliency": 0.0324
+      },
+      {
+        "token": "regarding",
+        "saliency": 0.0311
+      }
+    ],
+    "tfidf_pred_class_top_terms": {
+      "top_pos": [
+        {
+          "term": "north korea",
+          "contrib": 0.0925,
+          "weight": 0.5862
+        },
+        {
+          "term": "north",
+          "contrib": 0.066,
+          "weight": 0.4684
+        },
+        {
+          "term": "a",
+          "contrib": 0.0615,
+          "weight": 0.9684
+        },
+        {
+          "term": "t",
+          "contrib": 0.0578,
+          "weight": 1.0831
+        },
+        {
+          "term": "u",
+          "contrib": 0.0463,
+          "weight": 0.4572
+        },
+        {
+          "term": "korea",
+          "contrib": 0.0428,
+          "weight": 0.3036
+        }
+      ],
+      "top_neg": [
+        {
+          "term": "americans",
+          "contrib": -0.0562,
+          "weight": -0.428
+        },
+        {
+          "term": "things",
+          "contrib": -0.0486,
+          "weight": -0.5462
+        },
+        {
+          "term": "regarding",
+          "contrib": -0.0374,
+          "weight": -0.2316
+        }
+      ]
+    },
+    "tfidf_gold_class_top_terms": {
+      "top_pos": [
+        {
+          "term": "see the",
+          "contrib": 0.0521,
+          "weight": 0.3259
+        },
+        {
+          "term": "a because",
+          "contrib": 0.0459,
+          "weight": 0.2003
+        },
+        {
+          "term": "things",
+          "contrib": 0.0337,
+          "weight": 0.3786
+        },
+        {
+          "term": "one",
+          "contrib": 0.0254,
+          "weight": 0.3586
+        },
+        {
+          "term": "as",
+          "contrib": 0.0252,
+          "weight": 0.4172
+        },
+        {
+          "term": "it takes",
+          "contrib": 0.0242,
+          "weight": 0.1199
+        }
+      ],
+      "top_neg": [
+        {
+          "term": "q why",
+          "contrib": -0.0808,
+          "weight": -0.5131
+        },
+        {
+          "term": "u",
+          "contrib": -0.0375,
+          "weight": -0.3697
+        },
+        {
+          "term": "north korea",
+          "contrib": -0.0333,
+          "weight": -0.2114
+        }
+      ]
+    }
+  },
+  {
+    "id": "QEvasion_test_297",
+    "question": "Does it concern you that the Beirut Airport has been bombed?",
+    "answer": "I thought you were going to ask me about the pig.",
+    "answer_words": 11,
+    "gold": "Ambivalent Reply",
+    "gold_fine_maj": "Dodging",
+    "fine_agreement": 3,
+    "pred_best": "Clear Non-Reply",
+    "pred_fine_9class": "Declining to answer",
+    "pred_tfidf": "Clear Non-Reply",
+    "probs_best": {
+      "Clear Reply": 0.0025,
+      "Ambivalent Reply": 0.0523,
+      "Clear Non-Reply": 0.9452
+    },
+    "in_train_url": 0,
+    "modernbert_top_saliency_tokens": [
+      {
+        "token": "pig",
+        "saliency": 0.0737
+      },
+      {
+        "token": "bombed",
+        "saliency": 0.0717
+      },
+      {
+        "token": "you",
+        "saliency": 0.0539
+      },
+      {
+        "token": "ask",
+        "saliency": 0.0486
+      },
+      {
+        "token": "me",
+        "saliency": 0.0443
+      },
+      {
+        "token": "going",
+        "saliency": 0.043
+      },
+      {
+        "token": "beirut",
+        "saliency": 0.0404
+      },
+      {
+        "token": "thought",
+        "saliency": 0.0395
+      }
+    ],
+    "tfidf_pred_class_top_terms": {
+      "top_pos": [
+        {
+          "term": "a i",
+          "contrib": 0.2622,
+          "weight": 1.9194
+        },
+        {
+          "term": "you",
+          "contrib": 0.121,
+          "weight": 1.1976
+        },
+        {
+          "term": "you that",
+          "contrib": 0.089,
+          "weight": 0.4299
+        },
+        {
+          "term": "me",
+          "contrib": 0.0834,
+          "weight": 0.7854
+        },
+        {
+          "term": "about the",
+          "contrib": 0.0752,
+          "weight": 0.5499
+        },
+        {
+          "term": "the",
+          "contrib": 0.0539,
+          "weight": 0.5761
+        }
+      ],
+      "top_neg": [
+        {
+          "term": "you were",
+          "contrib": -0.0757,
+          "weight": -0.3148
+        },
+        {
+          "term": "that the",
+          "contrib": -0.0698,
+          "weight": -0.6318
+        },
+        {
+          "term": "has",
+          "contrib": -0.0624,
+          "weight": -0.6571
+        }
+      ]
+    },
+    "tfidf_gold_class_top_terms": {
+      "top_pos": [
+        {
+          "term": "does it",
+          "contrib": 0.0747,
+          "weight": 0.2763
+        },
+        {
+          "term": "that the",
+          "contrib": 0.0527,
+          "weight": 0.4764
+        },
+        {
+          "term": "does",
+          "contrib": 0.0466,
+          "weight": 0.3235
+        },
+        {
+          "term": "you were",
+          "contrib": 0.0372,
+          "weight": 0.1548
+        },
+        {
+          "term": "been",
+          "contrib": 0.0333,
+          "weight": 0.3608
+        },
+        {
+          "term": "were",
+          "contrib": 0.0307,
+          "weight": 0.28
+        }
+      ],
+      "top_neg": [
+        {
+          "term": "a i",
+          "contrib": -0.1496,
+          "weight": -1.095
+        },
+        {
+          "term": "about the",
+          "contrib": -0.0482,
+          "weight": -0.3525
+        },
+        {
+          "term": "you",
+          "contrib": -0.045,
+          "weight": -0.446
+        }
+      ]
+    }
+  }
+]

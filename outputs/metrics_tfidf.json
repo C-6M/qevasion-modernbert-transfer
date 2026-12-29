@@ -1,0 +1,833 @@
+{
+  "seed": 42,
+  "classes": [
+    "Clear Reply",
+    "Ambivalent Reply",
+    "Clear Non-Reply"
+  ],
+  "ablations_val": {
+    "length_only_shortcut": {
+      "n_samples": 508,
+      "accuracy": 0.478346,
+      "macro_precision": 0.421561,
+      "macro_recall": 0.485479,
+      "macro_f1": 0.42943,
+      "labels": [
+        "Clear Reply",
+        "Ambivalent Reply",
+        "Clear Non-Reply"
+      ],
+      "per_class": {
+        "Clear Reply": {
+          "support": 146,
+          "precision": 0.326389,
+          "recall": 0.321918,
+          "f1": 0.324138
+        },
+        "Ambivalent Reply": {
+          "support": 309,
+          "precision": 0.669388,
+          "recall": 0.530744,
+          "f1": 0.592058
+        },
+        "Clear Non-Reply": {
+          "support": 53,
+          "precision": 0.268908,
+          "recall": 0.603774,
+          "f1": 0.372093
+        }
+      },
+      "confusion_matrix": [
+        [
+          47,
+          67,
+          32
+        ],
+        [
+          90,
+          164,
+          55
+        ],
+        [
+          7,
+          14,
+          32
+        ]
+      ]
+    },
+    "tfidf_unigram_bal_qa": {
+      "n_samples": 508,
+      "accuracy": 0.531496,
+      "macro_precision": 0.470609,
+      "macro_recall": 0.498187,
+      "macro_f1": 0.481444,
+      "labels": [
+        "Clear Reply",
+        "Ambivalent Reply",
+        "Clear Non-Reply"
+      ],
+      "per_class": {
+        "Clear Reply": {
+          "support": 146,
+          "precision": 0.348101,
+          "recall": 0.376712,
+          "f1": 0.361842
+        },
+        "Ambivalent Reply": {
+          "support": 309,
+          "precision": 0.666667,
+          "recall": 0.608414,
+          "f1": 0.63621
+        },
+        "Clear Non-Reply": {
+          "support": 53,
+          "precision": 0.397059,
+          "recall": 0.509434,
+          "f1": 0.446281
+        }
+      },
+      "confusion_matrix": [
+        [
+          55,
+          73,
+          18
+        ],
+        [
+          98,
+          188,
+          23
+        ],
+        [
+          5,
+          21,
+          27
+        ]
+      ],
+      "vocab_size": 10862,
+      "elapsed_sec": 2.274
+    },
+    "tfidf_bigram_bal_qa": {
+      "n_samples": 508,
+      "accuracy": 0.590551,
+      "macro_precision": 0.542272,
+      "macro_recall": 0.52615,
+      "macro_f1": 0.533565,
+      "labels": [
+        "Clear Reply",
+        "Ambivalent Reply",
+        "Clear Non-Reply"
+      ],
+      "per_class": {
+        "Clear Reply": {
+          "support": 146,
+          "precision": 0.416667,
+          "recall": 0.410959,
+          "f1": 0.413793
+        },
+        "Ambivalent Reply": {
+          "support": 309,
+          "precision": 0.678233,
+          "recall": 0.695793,
+          "f1": 0.686901
+        },
+        "Clear Non-Reply": {
+          "support": 53,
+          "precision": 0.531915,
+          "recall": 0.471698,
+          "f1": 0.5
+        }
+      },
+      "confusion_matrix": [
+        [
+          60,
+          79,
+          7
+        ],
+        [
+          79,
+          215,
+          15
+        ],
+        [
+          5,
+          23,
+          25
+        ]
+      ],
+      "vocab_size": 50000,
+      "elapsed_sec": 5.462
+    },
+    "tfidf_bigram_unweighted_qa": {
+      "n_samples": 508,
+      "accuracy": 0.612205,
+      "macro_precision": 0.703374,
+      "macro_recall": 0.364789,
+      "macro_f1": 0.333109,
+      "labels": [
+        "Clear Reply",
+        "Ambivalent Reply",
+        "Clear Non-Reply"
+      ],
+      "per_class": {
+        "Clear Reply": {
+          "support": 146,
+          "precision": 0.487805,
+          "recall": 0.136986,
+          "f1": 0.213904
+        },
+        "Ambivalent Reply": {
+          "support": 309,
+          "precision": 0.622318,
+          "recall": 0.938511,
+          "f1": 0.748387
+        },
+        "Clear Non-Reply": {
+          "support": 53,
+          "precision": 1.0,
+          "recall": 0.018868,
+          "f1": 0.037037
+        }
+      },
+      "confusion_matrix": [
+        [
+          20,
+          126,
+          0
+        ],
+        [
+          19,
+          290,
+          0
+        ],
+        [
+          2,
+          50,
+          1
+        ]
+      ],
+      "vocab_size": 50000,
+      "elapsed_sec": 4.588
+    },
+    "tfidf_bigram_bal_sep": {
+      "n_samples": 508,
+      "accuracy": 0.588583,
+      "macro_precision": 0.540201,
+      "macro_recall": 0.523867,
+      "macro_f1": 0.53137,
+      "labels": [
+        "Clear Reply",
+        "Ambivalent Reply",
+        "Clear Non-Reply"
+      ],
+      "per_class": {
+        "Clear Reply": {
+          "support": 146,
+          "precision": 0.412587,
+          "recall": 0.40411,
+          "f1": 0.408304
+        },
+        "Ambivalent Reply": {
+          "support": 309,
+          "precision": 0.676101,
+          "recall": 0.695793,
+          "f1": 0.685805
+        },
+        "Clear Non-Reply": {
+          "support": 53,
+          "precision": 0.531915,
+          "recall": 0.471698,
+          "f1": 0.5
+        }
+      },
+      "confusion_matrix": [
+        [
+          59,
+          80,
+          7
+        ],
+        [
+          79,
+          215,
+          15
+        ],
+        [
+          5,
+          23,
+          25
+        ]
+      ],
+      "vocab_size": 50000,
+      "elapsed_sec": 3.725
+    },
+    "tfidf_bigram_bal_plain": {
+      "n_samples": 508,
+      "accuracy": 0.572835,
+      "macro_precision": 0.518512,
+      "macro_recall": 0.506413,
+      "macro_f1": 0.512059,
+      "labels": [
+        "Clear Reply",
+        "Ambivalent Reply",
+        "Clear Non-Reply"
+      ],
+      "per_class": {
+        "Clear Reply": {
+          "support": 146,
+          "precision": 0.383562,
+          "recall": 0.383562,
+          "f1": 0.383562
+        },
+        "Ambivalent Reply": {
+          "support": 309,
+          "precision": 0.671975,
+          "recall": 0.682848,
+          "f1": 0.677368
+        },
+        "Clear Non-Reply": {
+          "support": 53,
+          "precision": 0.5,
+          "recall": 0.45283,
+          "f1": 0.475248
+        }
+      },
+      "confusion_matrix": [
+        [
+          56,
+          81,
+          9
+        ],
+        [
+          83,
+          211,
+          15
+        ],
+        [
+          7,
+          22,
+          24
+        ]
+      ],
+      "vocab_size": 50000,
+      "elapsed_sec": 4.21
+    },
+    "tfidf_bigram_bal_q_only": {
+      "n_samples": 508,
+      "accuracy": 0.494094,
+      "macro_precision": 0.37787,
+      "macro_recall": 0.37869,
+      "macro_f1": 0.377928,
+      "labels": [
+        "Clear Reply",
+        "Ambivalent Reply",
+        "Clear Non-Reply"
+      ],
+      "per_class": {
+        "Clear Reply": {
+          "support": 146,
+          "precision": 0.34375,
+          "recall": 0.376712,
+          "f1": 0.359477
+        },
+        "Ambivalent Reply": {
+          "support": 309,
+          "precision": 0.632997,
+          "recall": 0.608414,
+          "f1": 0.620462
+        },
+        "Clear Non-Reply": {
+          "support": 53,
+          "precision": 0.156863,
+          "recall": 0.150943,
+          "f1": 0.153846
+        }
+      },
+      "confusion_matrix": [
+        [
+          55,
+          79,
+          12
+        ],
+        [
+          90,
+          188,
+          31
+        ],
+        [
+          15,
+          30,
+          8
+        ]
+      ],
+      "vocab_size": 7537,
+      "elapsed_sec": 0.609
+    },
+    "tfidf_bigram_bal_a_only": {
+      "n_samples": 508,
+      "accuracy": 0.580709,
+      "macro_precision": 0.525464,
+      "macro_recall": 0.509524,
+      "macro_f1": 0.516777,
+      "labels": [
+        "Clear Reply",
+        "Ambivalent Reply",
+        "Clear Non-Reply"
+      ],
+      "per_class": {
+        "Clear Reply": {
+          "support": 146,
+          "precision": 0.392857,
+          "recall": 0.376712,
+          "f1": 0.384615
+        },
+        "Ambivalent Reply": {
+          "support": 309,
+          "precision": 0.672897,
+          "recall": 0.699029,
+          "f1": 0.685714
+        },
+        "Clear Non-Reply": {
+          "support": 53,
+          "precision": 0.510638,
+          "recall": 0.45283,
+          "f1": 0.48
+        }
+      },
+      "confusion_matrix": [
+        [
+          55,
+          82,
+          9
+        ],
+        [
+          79,
+          216,
+          14
+        ],
+        [
+          6,
+          23,
+          24
+        ]
+      ],
+      "vocab_size": 50000,
+      "elapsed_sec": 5.533
+    },
+    "tfidf_bigram_bal_qa_C2": {
+      "n_samples": 508,
+      "accuracy": 0.590551,
+      "macro_precision": 0.552715,
+      "macro_recall": 0.492871,
+      "macro_f1": 0.514192,
+      "labels": [
+        "Clear Reply",
+        "Ambivalent Reply",
+        "Clear Non-Reply"
+      ],
+      "per_class": {
+        "Clear Reply": {
+          "support": 146,
+          "precision": 0.409091,
+          "recall": 0.369863,
+          "f1": 0.388489
+        },
+        "Ambivalent Reply": {
+          "support": 309,
+          "precision": 0.660819,
+          "recall": 0.731392,
+          "f1": 0.694316
+        },
+        "Clear Non-Reply": {
+          "support": 53,
+          "precision": 0.588235,
+          "recall": 0.377358,
+          "f1": 0.45977
+        }
+      },
+      "confusion_matrix": [
+        [
+          54,
+          87,
+          5
+        ],
+        [
+          74,
+          226,
+          9
+        ],
+        [
+          4,
+          29,
+          20
+        ]
+      ],
+      "vocab_size": 50000,
+      "elapsed_sec": 5.832
+    }
+  },
+  "test_models": {
+    "majority": {
+      "n_samples": 308,
+      "accuracy": 0.668831,
+      "macro_precision": 0.222944,
+      "macro_recall": 0.333333,
+      "macro_f1": 0.267185,
+      "labels": [
+        "Clear Reply",
+        "Ambivalent Reply",
+        "Clear Non-Reply"
+      ],
+      "per_class": {
+        "Clear Reply": {
+          "support": 79,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "Ambivalent Reply": {
+          "support": 206,
+          "precision": 0.668831,
+          "recall": 1.0,
+          "f1": 0.801556
+        },
+        "Clear Non-Reply": {
+          "support": 23,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          79,
+          0
+        ],
+        [
+          0,
+          206,
+          0
+        ],
+        [
+          0,
+          23,
+          0
+        ]
+      ]
+    },
+    "length_only_shortcut": {
+      "n_samples": 308,
+      "accuracy": 0.551948,
+      "macro_precision": 0.411867,
+      "macro_recall": 0.435438,
+      "macro_f1": 0.415417,
+      "labels": [
+        "Clear Reply",
+        "Ambivalent Reply",
+        "Clear Non-Reply"
+      ],
+      "per_class": {
+        "Clear Reply": {
+          "support": 79,
+          "precision": 0.321429,
+          "recall": 0.341772,
+          "f1": 0.331288
+        },
+        "Ambivalent Reply": {
+          "support": 206,
+          "precision": 0.751381,
+          "recall": 0.660194,
+          "f1": 0.702842
+        },
+        "Clear Non-Reply": {
+          "support": 23,
+          "precision": 0.162791,
+          "recall": 0.304348,
+          "f1": 0.212121
+        }
+      },
+      "confusion_matrix": [
+        [
+          27,
+          38,
+          14
+        ],
+        [
+          48,
+          136,
+          22
+        ],
+        [
+          9,
+          7,
+          7
+        ]
+      ]
+    },
+    "tfidf_unigram_bal": {
+      "n_samples": 308,
+      "accuracy": 0.512987,
+      "macro_precision": 0.399753,
+      "macro_recall": 0.428763,
+      "macro_f1": 0.408063,
+      "labels": [
+        "Clear Reply",
+        "Ambivalent Reply",
+        "Clear Non-Reply"
+      ],
+      "per_class": {
+        "Clear Reply": {
+          "support": 79,
+          "precision": 0.236559,
+          "recall": 0.278481,
+          "f1": 0.255814
+        },
+        "Ambivalent Reply": {
+          "support": 206,
+          "precision": 0.705556,
+          "recall": 0.616505,
+          "f1": 0.658031
+        },
+        "Clear Non-Reply": {
+          "support": 23,
+          "precision": 0.257143,
+          "recall": 0.391304,
+          "f1": 0.310345
+        }
+      },
+      "confusion_matrix": [
+        [
+          22,
+          47,
+          10
+        ],
+        [
+          63,
+          127,
+          16
+        ],
+        [
+          8,
+          6,
+          9
+        ]
+      ],
+      "vocab_size": 11650,
+      "elapsed_sec": 2.548
+    },
+    "tfidf_bigram_bal": {
+      "n_samples": 308,
+      "accuracy": 0.525974,
+      "macro_precision": 0.428473,
+      "macro_recall": 0.453313,
+      "macro_f1": 0.437106,
+      "labels": [
+        "Clear Reply",
+        "Ambivalent Reply",
+        "Clear Non-Reply"
+      ],
+      "per_class": {
+        "Clear Reply": {
+          "support": 79,
+          "precision": 0.252632,
+          "recall": 0.303797,
+          "f1": 0.275862
+        },
+        "Ambivalent Reply": {
+          "support": 206,
+          "precision": 0.699454,
+          "recall": 0.621359,
+          "f1": 0.658098
+        },
+        "Clear Non-Reply": {
+          "support": 23,
+          "precision": 0.333333,
+          "recall": 0.434783,
+          "f1": 0.377358
+        }
+      },
+      "confusion_matrix": [
+        [
+          24,
+          49,
+          6
+        ],
+        [
+          64,
+          128,
+          14
+        ],
+        [
+          7,
+          6,
+          10
+        ]
+      ],
+      "vocab_size": 50000,
+      "elapsed_sec": 4.868
+    },
+    "tfidf_bigram_unweighted": {
+      "n_samples": 308,
+      "accuracy": 0.685065,
+      "macro_precision": 0.752905,
+      "macro_recall": 0.400858,
+      "macro_f1": 0.402547,
+      "labels": [
+        "Clear Reply",
+        "Ambivalent Reply",
+        "Clear Non-Reply"
+      ],
+      "per_class": {
+        "Clear Reply": {
+          "support": 79,
+          "precision": 0.571429,
+          "recall": 0.101266,
+          "f1": 0.172043
+        },
+        "Ambivalent Reply": {
+          "support": 206,
+          "precision": 0.687285,
+          "recall": 0.970874,
+          "f1": 0.804829
+        },
+        "Clear Non-Reply": {
+          "support": 23,
+          "precision": 1.0,
+          "recall": 0.130435,
+          "f1": 0.230769
+        }
+      },
+      "confusion_matrix": [
+        [
+          8,
+          71,
+          0
+        ],
+        [
+          6,
+          200,
+          0
+        ],
+        [
+          0,
+          20,
+          3
+        ]
+      ],
+      "vocab_size": 50000,
+      "elapsed_sec": 4.848
+    },
+    "tfidf_bigram_bal_q_only": {
+      "n_samples": 308,
+      "accuracy": 0.503247,
+      "macro_precision": 0.3622,
+      "macro_recall": 0.362269,
+      "macro_f1": 0.35772,
+      "labels": [
+        "Clear Reply",
+        "Ambivalent Reply",
+        "Clear Non-Reply"
+      ],
+      "per_class": {
+        "Clear Reply": {
+          "support": 79,
+          "precision": 0.314607,
+          "recall": 0.35443,
+          "f1": 0.333333
+        },
+        "Ambivalent Reply": {
+          "support": 206,
+          "precision": 0.700565,
+          "recall": 0.601942,
+          "f1": 0.64752
+        },
+        "Clear Non-Reply": {
+          "support": 23,
+          "precision": 0.071429,
+          "recall": 0.130435,
+          "f1": 0.092308
+        }
+      },
+      "confusion_matrix": [
+        [
+          28,
+          41,
+          10
+        ],
+        [
+          53,
+          124,
+          29
+        ],
+        [
+          8,
+          12,
+          3
+        ]
+      ],
+      "vocab_size": 8772,
+      "elapsed_sec": 0.65
+    },
+    "tfidf_bigram_bal_a_only": {
+      "n_samples": 308,
+      "accuracy": 0.516234,
+      "macro_precision": 0.432131,
+      "macro_recall": 0.456263,
+      "macro_f1": 0.440019,
+      "labels": [
+        "Clear Reply",
+        "Ambivalent Reply",
+        "Clear Non-Reply"
+      ],
+      "per_class": {
+        "Clear Reply": {
+          "support": 79,
+          "precision": 0.27,
+          "recall": 0.341772,
+          "f1": 0.301676
+        },
+        "Ambivalent Reply": {
+          "support": 206,
+          "precision": 0.681564,
+          "recall": 0.592233,
+          "f1": 0.633766
+        },
+        "Clear Non-Reply": {
+          "support": 23,
+          "precision": 0.344828,
+          "recall": 0.434783,
+          "f1": 0.384615
+        }
+      },
+      "confusion_matrix": [
+        [
+          27,
+          48,
+          4
+        ],
+        [
+          69,
+          122,
+          15
+        ],
+        [
+          4,
+          9,
+          10
+        ]
+      ],
+      "vocab_size": 50000,
+      "elapsed_sec": 4.269
+    }
+  },
+  "best_val_config": {
+    "name": "tfidf_bigram_bal_qa",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "class_weight": "balanced",
+    "pair_mode": "qa_tags",
+    "C": 1.0,
+    "val_macro_f1": 0.533565
+  }
+}

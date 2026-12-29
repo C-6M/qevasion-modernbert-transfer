@@ -1,0 +1,303 @@
+{
+  "dataset": "EZ-STANCE (Subtask A Mixed)",
+  "meta": {
+    "dataset_name": "EZ-STANCE",
+    "subtask": "Subtask A (Target-based ZSSD, mixed noun-phrase + claim)",
+    "source": "Zhao & Caragea (ACL 2024), https://github.com/chenyez/EZ-STANCE",
+    "retrieved_at": "2026-12-28 21:41:42",
+    "raw_columns": [
+      "Keywords",
+      "Text",
+      "Target 1",
+      "Stance 1",
+      "seen?",
+      "Ori Text"
+    ],
+    "n_train": 32635,
+    "n_val": 6703,
+    "n_test": 7798,
+    "unique_targets_train": 26298,
+    "unique_targets_val": 6629,
+    "unique_targets_test": 7751,
+    "train_test_target_overlap": 0
+  },
+  "classes": [
+    "FAVOR",
+    "AGAINST",
+    "NONE"
+  ],
+  "seed": 42,
+  "models": {
+    "ezstance_majority": {
+      "n_samples": 7798,
+      "accuracy": 0.342267,
+      "macro_precision": 0.114089,
+      "macro_recall": 0.333333,
+      "macro_f1": 0.169995,
+      "labels": [
+        "FAVOR",
+        "AGAINST",
+        "NONE"
+      ],
+      "per_class": {
+        "FAVOR": {
+          "support": 2669,
+          "precision": 0.342267,
+          "recall": 1.0,
+          "f1": 0.509984
+        },
+        "AGAINST": {
+          "support": 2476,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "NONE": {
+          "support": 2653,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          2669,
+          0,
+          0
+        ],
+        [
+          2476,
+          0,
+          0
+        ],
+        [
+          2653,
+          0,
+          0
+        ]
+      ]
+    },
+    "ezstance_tfidf_lr": {
+      "n_samples": 7798,
+      "accuracy": 0.496666,
+      "macro_precision": 0.493871,
+      "macro_recall": 0.496247,
+      "macro_f1": 0.493945,
+      "labels": [
+        "FAVOR",
+        "AGAINST",
+        "NONE"
+      ],
+      "per_class": {
+        "FAVOR": {
+          "support": 2669,
+          "precision": 0.478873,
+          "recall": 0.420382,
+          "f1": 0.447725
+        },
+        "AGAINST": {
+          "support": 2476,
+          "precision": 0.461599,
+          "recall": 0.470921,
+          "f1": 0.466214
+        },
+        "NONE": {
+          "support": 2653,
+          "precision": 0.54114,
+          "recall": 0.597437,
+          "f1": 0.567897
+        }
+      },
+      "confusion_matrix": [
+        [
+          1122,
+          823,
+          724
+        ],
+        [
+          690,
+          1166,
+          620
+        ],
+        [
+          531,
+          537,
+          1585
+        ]
+      ],
+      "elapsed_sec": 12.0,
+      "vocab_size": 50000
+    },
+    "direct_transfer_zeroshot_proj": {
+      "n_samples": 7798,
+      "accuracy": 0.410362,
+      "macro_precision": 0.402736,
+      "macro_recall": 0.401637,
+      "macro_f1": 0.315468,
+      "labels": [
+        "FAVOR",
+        "AGAINST",
+        "NONE"
+      ],
+      "per_class": {
+        "FAVOR": {
+          "support": 2669,
+          "precision": 0.549934,
+          "recall": 0.313601,
+          "f1": 0.399427
+        },
+        "AGAINST": {
+          "support": 2476,
+          "precision": 0.280488,
+          "recall": 0.009289,
+          "f1": 0.017983
+        },
+        "NONE": {
+          "support": 2653,
+          "precision": 0.377785,
+          "recall": 0.88202,
+          "f1": 0.528993
+        }
+      },
+      "confusion_matrix": [
+        [
+          837,
+          31,
+          1801
+        ],
+        [
+          400,
+          23,
+          2053
+        ],
+        [
+          285,
+          28,
+          2340
+        ]
+      ],
+      "projection_rule": "Clear Reply->FAVOR, Clear Non-Reply->AGAINST, Ambivalent Reply->NONE"
+    },
+    "direct_transfer_frozen_probe": {
+      "n_samples": 7798,
+      "accuracy": 0.593614,
+      "macro_precision": 0.593701,
+      "macro_recall": 0.591947,
+      "macro_f1": 0.591894,
+      "labels": [
+        "FAVOR",
+        "AGAINST",
+        "NONE"
+      ],
+      "per_class": {
+        "FAVOR": {
+          "support": 2669,
+          "precision": 0.566207,
+          "recall": 0.615212,
+          "f1": 0.589693
+        },
+        "AGAINST": {
+          "support": 2476,
+          "precision": 0.582731,
+          "recall": 0.520598,
+          "f1": 0.549915
+        },
+        "NONE": {
+          "support": 2653,
+          "precision": 0.632167,
+          "recall": 0.64003,
+          "f1": 0.636074
+        }
+      },
+      "confusion_matrix": [
+        [
+          1642,
+          528,
+          499
+        ],
+        [
+          698,
+          1289,
+          489
+        ],
+        [
+          560,
+          395,
+          1698
+        ]
+      ],
+      "elapsed_sec": 143.21
+    },
+    "adapted_modernbert_ft": {
+      "n_samples": 7798,
+      "accuracy": 0.816491,
+      "macro_precision": 0.816645,
+      "macro_recall": 0.816325,
+      "macro_f1": 0.816219,
+      "labels": [
+        "FAVOR",
+        "AGAINST",
+        "NONE"
+      ],
+      "per_class": {
+        "FAVOR": {
+          "support": 2669,
+          "precision": 0.81578,
+          "recall": 0.856126,
+          "f1": 0.835466
+        },
+        "AGAINST": {
+          "support": 2476,
+          "precision": 0.824928,
+          "recall": 0.812601,
+          "f1": 0.818718
+        },
+        "NONE": {
+          "support": 2653,
+          "precision": 0.809226,
+          "recall": 0.780249,
+          "f1": 0.794473
+        }
+      },
+      "confusion_matrix": [
+        [
+          2285,
+          167,
+          217
+        ],
+        [
+          193,
+          2012,
+          271
+        ],
+        [
+          323,
+          260,
+          2070
+        ]
+      ],
+      "best_epoch": 2,
+      "max_length": 192,
+      "epochs": 2,
+      "batch_size": 32,
+      "lr_encoder": 3e-05,
+      "elapsed_sec": 1471.01,
+      "epoch_logs": [
+        {
+          "epoch": 1,
+          "train_loss": 0.7277,
+          "val_acc": 0.792481,
+          "val_macro_f1": 0.792663,
+          "epoch_sec": 794.8
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.4373,
+          "val_acc": 0.81098,
+          "val_macro_f1": 0.811229,
+          "epoch_sec": 577.5
+        }
+      ]
+    }
+  }
+}

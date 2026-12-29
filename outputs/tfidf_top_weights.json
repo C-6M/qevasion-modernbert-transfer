@@ -1,0 +1,380 @@
+{
+  "Clear Reply": {
+    "top_positive": [
+      {
+        "feature": "yes",
+        "weight": 2.9009
+      },
+      {
+        "feature": "a no",
+        "weight": 2.6488
+      },
+      {
+        "feature": "a yes",
+        "weight": 1.7737
+      },
+      {
+        "feature": "no",
+        "weight": 1.4621
+      },
+      {
+        "feature": "no i",
+        "weight": 1.2442
+      },
+      {
+        "feature": "a sure",
+        "weight": 1.0936
+      },
+      {
+        "feature": "no not",
+        "weight": 0.9036
+      },
+      {
+        "feature": "yes i",
+        "weight": 0.7639
+      },
+      {
+        "feature": "absolutely",
+        "weight": 0.6756
+      },
+      {
+        "feature": "we",
+        "weight": 0.6723
+      },
+      {
+        "feature": "so",
+        "weight": 0.6663
+      },
+      {
+        "feature": "t think",
+        "weight": 0.6564
+      },
+      {
+        "feature": "not at",
+        "weight": 0.656
+      },
+      {
+        "feature": "than",
+        "weight": 0.6559
+      },
+      {
+        "feature": "deal",
+        "weight": 0.636
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "what",
+        "weight": -1.08
+      },
+      {
+        "feature": "t know",
+        "weight": -1.073
+      },
+      {
+        "feature": "a well",
+        "weight": -0.892
+      },
+      {
+        "feature": "m not",
+        "weight": -0.8548
+      },
+      {
+        "feature": "a i",
+        "weight": -0.8244
+      },
+      {
+        "feature": "you re",
+        "weight": -0.7953
+      },
+      {
+        "feature": "going to",
+        "weight": -0.7906
+      },
+      {
+        "feature": "question",
+        "weight": -0.7898
+      },
+      {
+        "feature": "a you",
+        "weight": -0.7765
+      },
+      {
+        "feature": "you",
+        "weight": -0.7516
+      },
+      {
+        "feature": "q what",
+        "weight": -0.7153
+      },
+      {
+        "feature": "is it",
+        "weight": -0.6931
+      },
+      {
+        "feature": "tell",
+        "weight": -0.6788
+      },
+      {
+        "feature": "t want",
+        "weight": -0.6715
+      },
+      {
+        "feature": "going",
+        "weight": -0.6673
+      }
+    ]
+  },
+  "Ambivalent Reply": {
+    "top_positive": [
+      {
+        "feature": "believe",
+        "weight": 0.7686
+      },
+      {
+        "feature": "called",
+        "weight": 0.7024
+      },
+      {
+        "feature": "and",
+        "weight": 0.697
+      },
+      {
+        "feature": "call",
+        "weight": 0.6778
+      },
+      {
+        "feature": "this",
+        "weight": 0.6372
+      },
+      {
+        "feature": "great",
+        "weight": 0.6313
+      },
+      {
+        "feature": "of all",
+        "weight": 0.6091
+      },
+      {
+        "feature": "sir",
+        "weight": 0.6059
+      },
+      {
+        "feature": "political",
+        "weight": 0.6042
+      },
+      {
+        "feature": "if you",
+        "weight": 0.6037
+      },
+      {
+        "feature": "of that",
+        "weight": 0.5975
+      },
+      {
+        "feature": "country",
+        "weight": 0.5835
+      },
+      {
+        "feature": "s your",
+        "weight": 0.5733
+      },
+      {
+        "feature": "ask a",
+        "weight": 0.5719
+      },
+      {
+        "feature": "do you",
+        "weight": 0.5631
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "a no",
+        "weight": -1.1756
+      },
+      {
+        "feature": "i don",
+        "weight": -1.1388
+      },
+      {
+        "feature": "a i",
+        "weight": -1.095
+      },
+      {
+        "feature": "t know",
+        "weight": -0.9392
+      },
+      {
+        "feature": "don",
+        "weight": -0.8491
+      },
+      {
+        "feature": "don t",
+        "weight": -0.8407
+      },
+      {
+        "feature": "yes i",
+        "weight": -0.7235
+      },
+      {
+        "feature": "question",
+        "weight": -0.7037
+      },
+      {
+        "feature": "know",
+        "weight": -0.6716
+      },
+      {
+        "feature": "let you",
+        "weight": -0.6707
+      },
+      {
+        "feature": "yes",
+        "weight": -0.65
+      },
+      {
+        "feature": "i",
+        "weight": -0.6423
+      },
+      {
+        "feature": "q",
+        "weight": -0.6247
+      },
+      {
+        "feature": "m not",
+        "weight": -0.6125
+      },
+      {
+        "feature": "support",
+        "weight": -0.6099
+      }
+    ]
+  },
+  "Clear Non-Reply": {
+    "top_positive": [
+      {
+        "feature": "t know",
+        "weight": 2.0121
+      },
+      {
+        "feature": "a i",
+        "weight": 1.9194
+      },
+      {
+        "feature": "i don",
+        "weight": 1.5514
+      },
+      {
+        "feature": "question",
+        "weight": 1.4935
+      },
+      {
+        "feature": "m not",
+        "weight": 1.4673
+      },
+      {
+        "feature": "don",
+        "weight": 1.4021
+      },
+      {
+        "feature": "don t",
+        "weight": 1.3819
+      },
+      {
+        "feature": "you",
+        "weight": 1.1976
+      },
+      {
+        "feature": "t",
+        "weight": 1.0831
+      },
+      {
+        "feature": "what",
+        "weight": 1.0763
+      },
+      {
+        "feature": "questions",
+        "weight": 1.0258
+      },
+      {
+        "feature": "a you",
+        "weight": 1.0174
+      },
+      {
+        "feature": "not be",
+        "weight": 1.0143
+      },
+      {
+        "feature": "talk about",
+        "weight": 1.0098
+      },
+      {
+        "feature": "q",
+        "weight": 0.989
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "yes",
+        "weight": -2.2508
+      },
+      {
+        "feature": "a yes",
+        "weight": -1.8373
+      },
+      {
+        "feature": "a no",
+        "weight": -1.4732
+      },
+      {
+        "feature": "and",
+        "weight": -1.1955
+      },
+      {
+        "feature": "no",
+        "weight": -0.9681
+      },
+      {
+        "feature": "we",
+        "weight": -0.9468
+      },
+      {
+        "feature": "did",
+        "weight": -0.9073
+      },
+      {
+        "feature": "this",
+        "weight": -0.8681
+      },
+      {
+        "feature": "and i",
+        "weight": -0.8411
+      },
+      {
+        "feature": "said",
+        "weight": -0.8385
+      },
+      {
+        "feature": "they",
+        "weight": -0.8215
+      },
+      {
+        "feature": "absolutely",
+        "weight": -0.7793
+      },
+      {
+        "feature": "i think",
+        "weight": -0.7404
+      },
+      {
+        "feature": "i did",
+        "weight": -0.7298
+      },
+      {
+        "feature": "people",
+        "weight": -0.7276
+      }
+    ]
+  }
+}
